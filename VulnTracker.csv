@@ -1,260 +1,77 @@
 Title,cve_ids,cvss_v3,"Risk,Score",QID,Detection,Comment,https://lists.apache.org/thread/fgggbv3sjjqw7p6q0j88gspt9b2rb728
-Apache Tomcat Multiple Vulnerabilities,CVE-2026-116561,9.1,,,,11/24 CH - No Exploit/POC Available,"https://tomcat.apache.org/security-10.html#Fixed_in_Apache_Tomcat_10.1.62
-https://tomcat.apache.org/security-11.html#Fixed_in_Apache_Tomcat_11.0.29
-https://tomcat.apache.org/security-9.html#Fixed_in_Apache_Tomcat_9.0.124"
-Apache Tomcat Multiple Vulnerabilities,CVE-2026-121649,7.5,,,,11/24 CH - No Exploit/POC Available,"https://tomcat.apache.org/security-10.html#Fixed_in_Apache_Tomcat_10.1.62
-https://tomcat.apache.org/security-11.html#Fixed_in_Apache_Tomcat_11.0.29
-https://tomcat.apache.org/security-9.html#Fixed_in_Apache_Tomcat_9.0.124"
-Apache Tomcat Multiple Vulnerabilities,CVE-2026-116600,7.5,,,,11/24 CH - No Exploit/POC Available,"https://tomcat.apache.org/security-10.html#Fixed_in_Apache_Tomcat_10.1.62
-https://tomcat.apache.org/security-11.html#Fixed_in_Apache_Tomcat_11.0.29
-https://tomcat.apache.org/security-9.html#Fixed_in_Apache_Tomcat_9.0.124"
-Apache Tomcat Multiple Vulnerabilities,CVE-2026-116830,7.5,,,,11/24 CH - No Exploit/POC Available,"https://tomcat.apache.org/security-10.html#Fixed_in_Apache_Tomcat_10.1.62
-https://tomcat.apache.org/security-11.html#Fixed_in_Apache_Tomcat_11.0.29
-https://tomcat.apache.org/security-9.html#Fixed_in_Apache_Tomcat_9.0.124"
-Apache Tomcat Multiple Vulnerabilities,CVE-2026-106012,7.3,,,,11/24 CH - No Exploit/POC Available,"https://tomcat.apache.org/security-10.html#Fixed_in_Apache_Tomcat_10.1.62
-https://tomcat.apache.org/security-11.html#Fixed_in_Apache_Tomcat_11.0.29
-https://tomcat.apache.org/security-9.html#Fixed_in_Apache_Tomcat_9.0.124"
-Apache Tomcat Multiple Vulnerabilities,CVE-2026-118436,7.5,,,,11/24 CH - No Exploit/POC Available,"https://tomcat.apache.org/security-10.html#Fixed_in_Apache_Tomcat_10.1.62
-https://tomcat.apache.org/security-11.html#Fixed_in_Apache_Tomcat_11.0.29
-https://tomcat.apache.org/security-9.html#Fixed_in_Apache_Tomcat_9.0.124"
-Apache Tomcat Multiple Vulnerabilities,CVE-2026-95517,9.1,,,,11/24 CH - No Exploit/POC Available,"https://tomcat.apache.org/security-10.html#Fixed_in_Apache_Tomcat_10.1.62
-https://tomcat.apache.org/security-11.html#Fixed_in_Apache_Tomcat_11.0.29
-https://tomcat.apache.org/security-9.html#Fixed_in_Apache_Tomcat_9.0.124"
-Apache Tomcat Multiple Vulnerabilities,CVE-2026-118233,7.5,,,,11/24 CH - No Exploit/POC Available,"https://tomcat.apache.org/security-10.html#Fixed_in_Apache_Tomcat_10.1.62
-https://tomcat.apache.org/security-11.html#Fixed_in_Apache_Tomcat_11.0.29
-https://tomcat.apache.org/security-9.html#Fixed_in_Apache_Tomcat_9.0.124"
-Apache Tomcat Multiple Vulnerabilities,CVE-2026-118028,9.1,,,,11/24 CH - No Exploit/POC Available,"https://tomcat.apache.org/security-10.html#Fixed_in_Apache_Tomcat_10.1.62
-https://tomcat.apache.org/security-11.html#Fixed_in_Apache_Tomcat_11.0.29
-https://tomcat.apache.org/security-9.html#Fixed_in_Apache_Tomcat_9.0.124"
-Apache Tomcat Multiple Vulnerabilities,CVE-2026-117517,7.3,,,,11/24 CH - No Exploit Known. POC Available,"https://tomcat.apache.org/security-10.html#Fixed_in_Apache_Tomcat_10.1.62
-https://tomcat.apache.org/security-11.html#Fixed_in_Apache_Tomcat_11.0.29
-https://tomcat.apache.org/security-9.html#Fixed_in_Apache_Tomcat_9.0.124"
-Cisco Multiple Products Multiple nginx Arbitrary Code Execution Vulnerabilities,CVE-2026-123634,8.1,,,,11/24 CH - No Exploit Known. POC Available,https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s
-Cisco Multiple Products Multiple nginx Arbitrary Code Execution Vulnerabilities,CVE-2026-121810,8.1,,,,11/24 CH - No Exploit Known. POC Available,https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s
-Cisco Multiple Products Multiple nginx Arbitrary Code Execution Vulnerabilities,CVE-2026-123633,8.1,,,,11/24 CH - No Exploit Known. POC Available,https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s
-Cisco Multiple Products Multiple nginx Arbitrary Code Execution Vulnerabilities,CVE-2026-123007,8.1,,,,11/24 CH - No Exploit Known. POC Available,https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s
-Cisco Multiple Products Multiple nginx Arbitrary Code Execution Vulnerabilities,CVE-2026-113425,8.1,,,,11/24 CH - No Exploit Known. POC Available,https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s
-Commvault Multiple Vulnerabilities,CVE-2026-77093,7.1,,,,11/24 CH - No Exploit/POC Available,"https://documentation.commvault.com/securityadvisories/CV_2026_07_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_1.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_10.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_2.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_3.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_5.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_6.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_7.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_8.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_9.html"
-Commvault Multiple Vulnerabilities,CVE-2026-77095,7.1,,,,11/24 CH - No Exploit/POC Available,"https://documentation.commvault.com/securityadvisories/CV_2026_07_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_1.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_10.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_2.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_3.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_5.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_6.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_7.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_8.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_9.html"
-Commvault Multiple Vulnerabilities,CVE-2026-77090,7.1,,,,11/24 CH - No Exploit/POC Available,"https://documentation.commvault.com/securityadvisories/CV_2026_07_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_1.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_10.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_2.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_3.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_5.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_6.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_7.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_8.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_9.html"
-Commvault Multiple Vulnerabilities,CVE-2026-77094,7.1,,,,11/24 CH - No Exploit/POC Available,"https://documentation.commvault.com/securityadvisories/CV_2026_07_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_1.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_10.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_2.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_3.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_5.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_6.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_7.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_8.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_9.html"
-Commvault Multiple Vulnerabilities,CVE-2026-18228,7.1,,,,11/24 CH - No Exploit/POC Available,"https://documentation.commvault.com/securityadvisories/CV_2026_07_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_1.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_10.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_2.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_3.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_5.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_6.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_7.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_8.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_9.html"
-Commvault Multiple Vulnerabilities,CVE-2026-77100,8.7,,,,11/24 CH - No Exploit/POC Available,"https://documentation.commvault.com/securityadvisories/CV_2026_07_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_1.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_10.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_2.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_3.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_5.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_6.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_7.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_8.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_9.html"
-Commvault Multiple Vulnerabilities,CVE-2026-97333,7.1,,,,11/24 CH - No Exploit/POC Available,"https://documentation.commvault.com/securityadvisories/CV_2026_07_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_1.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_10.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_2.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_3.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_5.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_6.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_7.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_8.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_9.html"
-Commvault Multiple Vulnerabilities,CVE-2026-97334,8.7,,,,11/24 CH - No Exploit/POC Available,"https://documentation.commvault.com/securityadvisories/CV_2026_07_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_1.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_10.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_2.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_3.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_5.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_6.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_7.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_8.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_9.html"
-Commvault Multiple Vulnerabilities,CVE-2026-77099,9.8,,,,11/24 CH - No Exploit/POC Available,"https://documentation.commvault.com/securityadvisories/CV_2026_07_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_1.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_10.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_2.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_3.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_5.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_6.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_7.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_8.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_9.html"
-Commvault Multiple Vulnerabilities,CVE-2026-77096,7.7,,,,11/24 CH - No Exploit/POC Available,"https://documentation.commvault.com/securityadvisories/CV_2026_07_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_1.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_10.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_2.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_3.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_4.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_5.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_6.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_7.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_8.html
-https://documentation.commvault.com/securityadvisories/CV_2026_10_9.html"
-F5 Multiple BIG-IP Products PHP Arbitrary Code Execution Vulnerability,CVE-2026-126714,8.1,,,,11/24 CH - No Exploit/POC Available,https://my.f5.com/manage/s/article/K000164320
-F5OS-A Vim Rejection Notice,CVE-2026-55892,5.5,,,,11/24 CH - No Exploit/POC Available,https://my.f5.com/manage/s/article/K000164280
-F5OS-A Vim Rejection Notice,CVE-2025-24014,4.2,,,,11/24 CH - No Exploit/POC Available,https://my.f5.com/manage/s/article/K000164281
-IBM Power Systems OPENBMC Denial of Service Vulnerability,CVE-2026-17426,6.5,,,,11/24 CH - No Exploit/POC Available,https://www.ibm.com/support/pages/node/7291689
-Log4net Multiple Data Manipulation Vulnerabilities,CVE-2026-105243,5.3,,,,11/24 CH - No Exploit/POC Available,"https://lists.apache.org/thread.html/hg8dgh3oy8bp3dhb8nsygk9kw2o401ws
-https://lists.apache.org/thread.html/jr6fj5skv1vnjbc9jmt8bp151p8ow1rp
-https://lists.apache.org/thread.html/zg6dbqm4ztm7j3c21nfsqj0yxm5yrpdx
-https://lists.apache.org/thread/q7649hhdodthoqw8jsjgtnb4m8qfy6d6"
-Log4net Multiple Data Manipulation Vulnerabilities,CVE-2026-105242,5.3,,,,11/24 CH - No Exploit/POC Available,"https://lists.apache.org/thread.html/hg8dgh3oy8bp3dhb8nsygk9kw2o401ws
-https://lists.apache.org/thread.html/jr6fj5skv1vnjbc9jmt8bp151p8ow1rp
-https://lists.apache.org/thread.html/zg6dbqm4ztm7j3c21nfsqj0yxm5yrpdx
-https://lists.apache.org/thread/q7649hhdodthoqw8jsjgtnb4m8qfy6d6"
-Log4net Multiple Data Manipulation Vulnerabilities,CVE-2026-105241,5.3,,,,11/24 CH - No Exploit/POC Available,"https://lists.apache.org/thread.html/hg8dgh3oy8bp3dhb8nsygk9kw2o401ws
-https://lists.apache.org/thread.html/jr6fj5skv1vnjbc9jmt8bp151p8ow1rp
-https://lists.apache.org/thread.html/zg6dbqm4ztm7j3c21nfsqj0yxm5yrpdx
-https://lists.apache.org/thread/q7649hhdodthoqw8jsjgtnb4m8qfy6d6"
-Log4net Multiple Data Manipulation Vulnerabilities,CVE-2026-105239,5.3,,,,11/24 CH - No Exploit/POC Available,"https://lists.apache.org/thread.html/hg8dgh3oy8bp3dhb8nsygk9kw2o401ws
-https://lists.apache.org/thread.html/jr6fj5skv1vnjbc9jmt8bp151p8ow1rp
-https://lists.apache.org/thread.html/zg6dbqm4ztm7j3c21nfsqj0yxm5yrpdx
-https://lists.apache.org/thread/q7649hhdodthoqw8jsjgtnb4m8qfy6d6"
-Log4net Multiple Data Manipulation Vulnerabilities,CVE-2026-105244,5.3,,,,11/24 CH - No Exploit/POC Available,"https://lists.apache.org/thread.html/hg8dgh3oy8bp3dhb8nsygk9kw2o401ws
-https://lists.apache.org/thread.html/jr6fj5skv1vnjbc9jmt8bp151p8ow1rp
-https://lists.apache.org/thread.html/zg6dbqm4ztm7j3c21nfsqj0yxm5yrpdx
-https://lists.apache.org/thread/q7649hhdodthoqw8jsjgtnb4m8qfy6d6"
-Red Hat Advanced Cluster Management for Kubernetes Multiple Denial of Service Vulnerabilities,CVE-2026-84445,7.5,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:71116
-https://pkg.go.dev/vuln/GO-2026-6222"
-Red Hat Advanced Cluster Management for Kubernetes Multiple Denial of Service Vulnerabilities,CVE-2026-46603,7.5,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:71116
-https://pkg.go.dev/vuln/GO-2026-6222"
-Red Hat Ansible Automation Platform Multiple Vulnerabilities,CVE-2026-106503,8.1,,,,11/24 CH - No Exploit/POC Available,https://access.redhat.com/errata/RHSA-2026:86675
-Red Hat Ansible Automation Platform Multiple Vulnerabilities,CVE-2026-82333,7.5,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:86675
-https://www.ibm.com/support/pages/node/7293039"
-Red Hat Ansible Automation Platform Multiple Vulnerabilities,CVE-2026-106501,9.6,,,,11/24 CH - No Exploit/POC Available,https://access.redhat.com/errata/RHSA-2026:86675
-Red Hat Ansible Automation Platform Multiple Vulnerabilities,CVE-2026-77037,7.5,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:86675
-https://www.ibm.com/support/pages/node/7293039"
-Red Hat Ansible Automation Platform Multiple Vulnerabilities,CVE-2026-92955,10,,,,11/24 CH - No Exploit/POC Available,https://access.redhat.com/errata/RHSA-2026:86675
-Red Hat Ansible Automation Platform Multiple Vulnerabilities,CVE-2026-102990,7.5,,,,11/24 CH - No Exploit/POC Available,https://access.redhat.com/errata/RHSA-2026:86675
-Red Hat Ansible Automation Platform Multiple Vulnerabilities,CVE-2026-77301,7.5,,,,11/24 CH - No Exploit/POC Available,https://access.redhat.com/errata/RHSA-2026:86675
-Red Hat update for dotnet8.0,CVE-2026-26130,7.5,,,,11/24 CH - No Exploit/POC Available,https://access.redhat.com/errata/RHSA-2026:10082
-Red Hat update for golang,CVE-2026-97032,7.5,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:87041
-https://access.redhat.com/errata/RHSA-2026:87042
-https://access.redhat.com/errata/RHSA-2026:87043"
-Red Hat update for golang,CVE-2026-78663,9.1,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:87041
-https://access.redhat.com/errata/RHSA-2026:87042
-https://access.redhat.com/errata/RHSA-2026:87043"
-Red Hat update for golang,CVE-2026-56866,7.5,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:87041
-https://access.redhat.com/errata/RHSA-2026:87042
-https://access.redhat.com/errata/RHSA-2026:87043"
-Red Hat update for golang,CVE-2026-97030,6.1,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:87041
-https://access.redhat.com/errata/RHSA-2026:87042
-https://access.redhat.com/errata/RHSA-2026:87043"
-Red Hat update for golang,CVE-2026-94440,7.5,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:87041
-https://access.redhat.com/errata/RHSA-2026:87042
-https://access.redhat.com/errata/RHSA-2026:87043"
-Red Hat update for golang,CVE-2026-94444,7.8,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:87041
-https://access.redhat.com/errata/RHSA-2026:87042
-https://access.redhat.com/errata/RHSA-2026:87043"
-Red Hat update for golang,CVE-2026-94447,7.8,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:87041
-https://access.redhat.com/errata/RHSA-2026:87042
-https://access.redhat.com/errata/RHSA-2026:87043"
-Red Hat update for golang,CVE-2026-78669,7.5,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:87041
-https://access.redhat.com/errata/RHSA-2026:87042
-https://access.redhat.com/errata/RHSA-2026:87043"
-Red Hat update for golang,CVE-2026-94448,6.1,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:87041
-https://access.redhat.com/errata/RHSA-2026:87042
-https://access.redhat.com/errata/RHSA-2026:87043"
-Red Hat update for golang,CVE-2026-97031,7.5,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:87041
-https://access.redhat.com/errata/RHSA-2026:87042
-https://access.redhat.com/errata/RHSA-2026:87043"
-Red Hat update for golang,CVE-2026-78667,7.5,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:87041
-https://access.redhat.com/errata/RHSA-2026:87042
-https://access.redhat.com/errata/RHSA-2026:87043"
-Red Hat update for golang,CVE-2026-78659,7.5,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:87041
-https://access.redhat.com/errata/RHSA-2026:87042
-https://access.redhat.com/errata/RHSA-2026:87043"
-Red Hat update for golang,CVE-2026-94439,7.5,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:87041
-https://access.redhat.com/errata/RHSA-2026:87042
-https://access.redhat.com/errata/RHSA-2026:87043"
-Red Hat update for golang,CVE-2026-78660,7.5,,,,11/24 CH - No Exploit/POC Available,"https://access.redhat.com/errata/RHSA-2026:87041
-https://access.redhat.com/errata/RHSA-2026:87042
-https://access.redhat.com/errata/RHSA-2026:87043"
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131188,7.1,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131184,6.4,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-76543,5.4,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-76537,4.3,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131179,7.6,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131191,4.3,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131196,7.5,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131197,6.4,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-76536,9.4,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-76541,4.8,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131192,7.5,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-76535,9.1,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-76542,5.9,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131187,4.3,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131186,6.5,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131174,5.4,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131195,5.9,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-76532,4.3,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-76539,6.5,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131189,5.3,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131185,6.5,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131182,7.6,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131180,6.3,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131183,5.4,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-76544,8.1,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131193,4.3,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131178,7.6,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-76538,8.8,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-76545,6.5,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131194,4.6,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-76540,8.8,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131177,7.1,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131175,7.6,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
-Splunk Enterprise Multiple Vulnerabilities,CVE-2026-131181,7.1,,,,11/24 CH - No Exploit/POC Available,https://advisory.splunk.com/advisories/SVD-2026-1103
+Red Hat update for bind,CVE-2026-19666,7.5,,,,11/30 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:95726
+Red Hat update for bind,CVE-2026-80274,7.5,,,,11/30 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:95726
+Red Hat update for bind,CVE-2026-19630,7.5,,,,11/30 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:95726
+GitLab Multiple Vulnerabilities,CVE-2026-132156,6.5,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
+GitLab Multiple Vulnerabilities,CVE-2026-119452,6.7,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
+GitLab Multiple Vulnerabilities,CVE-2026-132794,4.3,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
+GitLab Multiple Vulnerabilities,CVE-2026-16744,5,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
+GitLab Multiple Vulnerabilities,CVE-2026-81336,6.5,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
+GitLab Multiple Vulnerabilities,CVE-2026-132102,5.3,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
+GitLab Multiple Vulnerabilities,CVE-2026-132822,6.5,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
+GitLab Multiple Vulnerabilities,CVE-2026-129982,4.2,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
+GitLab Multiple Vulnerabilities,CVE-2026-135221,6.3,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
+GitLab Multiple Vulnerabilities,CVE-2026-17194,5.7,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
+GitLab Multiple Vulnerabilities,CVE-2026-131867,6.3,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
+GitLab Multiple Vulnerabilities,CVE-2026-135636,3.5,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
+GitLab Multiple Vulnerabilities,CVE-2026-107633,4.3,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
+VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123909,5.2,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
+https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
+https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
+https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123907,7.5,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
+https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
+https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
+https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123926,6.5,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
+https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
+https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
+https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123905,7.5,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
+https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
+https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
+https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123915,6.3,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
+https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
+https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
+https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123924,3.6,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
+https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
+https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
+https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123918,5.5,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
+https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
+https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
+https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123910,9.8,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
+https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
+https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
+https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123914,6.7,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
+https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
+https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
+https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123911,9.8,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
+https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
+https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
+https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123916,5.5,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
+https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
+https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
+https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123913,8.2,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
+https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
+https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
+https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123912,9.3,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
+https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
+https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
+https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123906,7.5,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
+https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
+https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
+https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123903,9.8,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
+https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
+https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
+https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
