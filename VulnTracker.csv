@@ -1,77 +1,1222 @@
 Title,cve_ids,cvss_v3,"Risk,Score",QID,Detection,Comment,https://lists.apache.org/thread/fgggbv3sjjqw7p6q0j88gspt9b2rb728
-Red Hat update for bind,CVE-2026-19666,7.5,,,,11/30 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:95726
-Red Hat update for bind,CVE-2026-80274,7.5,,,,11/30 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:95726
-Red Hat update for bind,CVE-2026-19630,7.5,,,,11/30 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:95726
-GitLab Multiple Vulnerabilities,CVE-2026-132156,6.5,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
-GitLab Multiple Vulnerabilities,CVE-2026-119452,6.7,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
-GitLab Multiple Vulnerabilities,CVE-2026-132794,4.3,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
-GitLab Multiple Vulnerabilities,CVE-2026-16744,5,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
-GitLab Multiple Vulnerabilities,CVE-2026-81336,6.5,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
-GitLab Multiple Vulnerabilities,CVE-2026-132102,5.3,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
-GitLab Multiple Vulnerabilities,CVE-2026-132822,6.5,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
-GitLab Multiple Vulnerabilities,CVE-2026-129982,4.2,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
-GitLab Multiple Vulnerabilities,CVE-2026-135221,6.3,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
-GitLab Multiple Vulnerabilities,CVE-2026-17194,5.7,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
-GitLab Multiple Vulnerabilities,CVE-2026-131867,6.3,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
-GitLab Multiple Vulnerabilities,CVE-2026-135636,3.5,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
-GitLab Multiple Vulnerabilities,CVE-2026-107633,4.3,,,,11/30 CH - No Exploit/POC known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released
-VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123909,5.2,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
-https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
-https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
-https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123907,7.5,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
-https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
-https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
-https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123926,6.5,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
-https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
-https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
-https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123905,7.5,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
-https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
-https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
-https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123915,6.3,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
-https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
-https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
-https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123924,3.6,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
-https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
-https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
-https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123918,5.5,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
-https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
-https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
-https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123910,9.8,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
-https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
-https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
-https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123914,6.7,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
-https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
-https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
-https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123911,9.8,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
-https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
-https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
-https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123916,5.5,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
-https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
-https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
-https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123913,8.2,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
-https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
-https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
-https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123912,9.3,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
-https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
-https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
-https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123906,7.5,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
-https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
-https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
-https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
-VMware Multiple Products Multiple Vulnerabilities,CVE-2026-123903,9.8,,,,11/30 CH - No Exploit/POC known,"https://knowledge.broadcom.com/external/article/463264/vmc-impact-of-vmsa20260011-on-vmware-clo.html
-https://knowledge.broadcom.com/external/article/463501/vmware-telco-cloud-response-to-vmsa20260.html
-https://knowledge.broadcom.com/external/article/463535/manual-interim-workaround-for-cve2026123.html
-https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+IBM AIX libxml2 Multiple Vulnerabilities,CVE-2026-86143,7.3,,,,12/1 CH - No Exploit/POC known,"https://aix.software.ibm.com/aix/efixes/security/libxml2_advisory12.asc
+https://www.ibm.com/support/pages/node/7293277"
+IBM AIX libxml2 Multiple Vulnerabilities,CVE-2026-86144,7.8,,,,12/1 CH - No Exploit/POC known,"https://aix.software.ibm.com/aix/efixes/security/libxml2_advisory12.asc
+https://www.ibm.com/support/pages/node/7293277"
+IBM AIX libxml2 Multiple Vulnerabilities,CVE-2026-86140,7.8,,,,12/1 CH - No Exploit/POC known,"https://aix.software.ibm.com/aix/efixes/security/libxml2_advisory12.asc
+https://www.ibm.com/support/pages/node/7293277"
+IBM AIX Perl Denial of Service Vulnerability,CVE-2026-82560,7.5,,,,12/1 CH - No Exploit/POC known,"https://aix.software.ibm.com/aix/efixes/security/perl_advisory15.asc
+https://www.ibm.com/support/pages/node/7295345"
+Red Hat Ansible Automation Platform Multiple Vulnerabilities,CVE-2026-69243,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:87120
+https://bugzilla.redhat.com/show_bug.cgi?id=2522227
+https://bugzilla.redhat.com/show_bug.cgi?id=2533037
+https://kb.cert.org/vuls/id/762428"
+Red Hat Ansible Automation Platform Multiple Vulnerabilities,CVE-2026-97689,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:100136
+https://access.redhat.com/errata/RHSA-2026:100141
+https://access.redhat.com/errata/RHSA-2026:100143
+https://access.redhat.com/errata/RHSA-2026:87120
+https://bugzilla.redhat.com/show_bug.cgi?id=2522227
+https://bugzilla.redhat.com/show_bug.cgi?id=2533037
+https://kb.cert.org/vuls/id/762428"
+Red Hat Ansible Automation Platform Multiple Vulnerabilities,CVE-2026-45820,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:87120
+https://bugzilla.redhat.com/show_bug.cgi?id=2522227
+https://bugzilla.redhat.com/show_bug.cgi?id=2533037
+https://kb.cert.org/vuls/id/762428"
+Red Hat Ansible Automation Platform Multiple Vulnerabilities,CVE-2026-103262,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:87120
+https://bugzilla.redhat.com/show_bug.cgi?id=2522227
+https://bugzilla.redhat.com/show_bug.cgi?id=2533037
+https://kb.cert.org/vuls/id/762428"
+Red Hat Ansible Automation Platform Multiple Vulnerabilities,CVE-2026-96760,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:87120
+https://bugzilla.redhat.com/show_bug.cgi?id=2522227
+https://bugzilla.redhat.com/show_bug.cgi?id=2533037
+https://kb.cert.org/vuls/id/762428"
+Red Hat Ansible Automation Platform Multiple Vulnerabilities,CVE-2026-93599,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:87120
+https://bugzilla.redhat.com/show_bug.cgi?id=2522227
+https://bugzilla.redhat.com/show_bug.cgi?id=2533037
+https://kb.cert.org/vuls/id/762428"
+Red Hat Ansible Automation Platform Multiple Vulnerabilities,CVE-2026-92982,8.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:87120
+https://bugzilla.redhat.com/show_bug.cgi?id=2522227
+https://bugzilla.redhat.com/show_bug.cgi?id=2533037
+https://kb.cert.org/vuls/id/762428"
+Red Hat Ansible Automation Platform Multiple Vulnerabilities,CVE-2026-104851,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:87120
+https://bugzilla.redhat.com/show_bug.cgi?id=2522227
+https://bugzilla.redhat.com/show_bug.cgi?id=2533037
+https://kb.cert.org/vuls/id/762428"
+Red Hat Ansible Automation Platform Multiple Vulnerabilities,CVE-2026-27459,9.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:87120
+https://bugzilla.redhat.com/show_bug.cgi?id=2522227
+https://bugzilla.redhat.com/show_bug.cgi?id=2533037
+https://kb.cert.org/vuls/id/762428"
+Red Hat glib2 Rejection Notice,CVE-2026-16118,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102189
+Red Hat librabbitmq Rejection Notice,CVE-2026-61547,9.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102157
+https://access.redhat.com/errata/RHSA-2026:103286"
+Red Hat python-urwid Rejection Notice,CVE-2026-9323,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104682
+https://access.redhat.com/errata/RHSA-2026:104683"
+Red Hat update for cifs-utils,CVE-2026-104715,7.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102886
+https://access.redhat.com/errata/RHSA-2026:102887"
+Red Hat update for cockpit,CVE-2026-91149,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102348
+Red Hat update for cockpit,CVE-2026-76235,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102348
+Red Hat update for curl,CVE-2025-14017,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102194
+Red Hat update for curl,CVE-2026-80230,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102194
+Red Hat update for curl,CVE-2026-18924,9.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102194
+Red Hat update for dhcp,CVE-2026-19630,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102933
+Red Hat update for firefox,CVE-2026-117977,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117960,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117998,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117967,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117999,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117912,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117965,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117928,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-113470,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117957,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117913,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117916,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117865,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117927,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117906,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117902,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117878,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117875,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117935,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117948,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117877,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117880,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117885,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117966,7.3,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117863,7.4,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117992,7.4,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117959,7.4,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117958,7.4,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117976,7.4,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117892,7.3,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117866,7.3,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117891,7.3,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117963,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117956,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117983,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117952,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117907,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-93990,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117972,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117986,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117922,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117946,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117860,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-118000,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117873,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-118003,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-118002,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117864,8.3,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117985,8.3,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117861,8.3,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117962,8.3,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117971,8.3,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117868,8.3,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117997,8.3,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117990,8.3,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117975,8.3,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117914,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117871,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117900,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117932,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117889,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117996,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117947,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117978,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117945,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117924,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117937,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117943,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117938,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-100801,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117939,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117915,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117887,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117886,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117953,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117882,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117993,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117936,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117869,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117941,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117974,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117884,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117921,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117949,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117911,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117968,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117984,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117923,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117883,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117905,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117964,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117955,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117893,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117908,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117897,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117951,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117970,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117881,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117991,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117904,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117872,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117909,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117961,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117919,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117870,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117934,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117890,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117982,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117926,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-118004,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117942,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117898,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117930,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117940,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117979,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117895,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117876,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117931,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117954,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117896,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117867,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117989,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117899,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117918,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117874,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117950,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117944,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117903,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117969,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117995,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117973,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117994,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117929,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117879,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117987,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117910,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117925,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117901,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117888,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117894,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117933,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117988,9.6,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117920,9.6,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117980,9.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117981,9.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117917,9.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for firefox,CVE-2026-117862,9.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104665
+https://access.redhat.com/errata/RHSA-2026:104670
+https://access.redhat.com/errata/RHSA-2026:104671"
+Red Hat update for flatpak,CVE-2026-92162,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102181
+Red Hat update for freerdp,CVE-2026-109242,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102212
+https://access.redhat.com/errata/RHSA-2026:104747"
+Red Hat update for freerdp,CVE-2026-111880,7.4,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102212
+https://access.redhat.com/errata/RHSA-2026:104747"
+Red Hat update for git,CVE-2026-114466,7.2,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104818
+https://access.redhat.com/errata/RHSA-2026:104819
+https://access.redhat.com/errata/RHSA-2026:104820"
+Red Hat update for git,CVE-2026-105437,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104818
+https://access.redhat.com/errata/RHSA-2026:104819
+https://access.redhat.com/errata/RHSA-2026:104820"
+Red Hat update for git-lfs,CVE-2026-111943,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102187
+Red Hat update for git-lfs,CVE-2026-78669,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102184
+https://access.redhat.com/errata/RHSA-2026:102185
+https://access.redhat.com/errata/RHSA-2026:102187"
+Red Hat update for git-lfs,CVE-2026-56862,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102184
+https://access.redhat.com/errata/RHSA-2026:102185"
+Red Hat update for kernel,CVE-2026-90057,7.3,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-98122,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-31503,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-89861,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-99288,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102167
+https://access.redhat.com/errata/RHSA-2026:104677"
+Red Hat update for kernel,CVE-2026-74569,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104679
+Red Hat update for kernel,CVE-2026-90398,7,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-31581,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104679
+Red Hat update for kernel,CVE-2026-53136,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104677
+Red Hat update for kernel,CVE-2026-81003,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104677
+Red Hat update for kernel,CVE-2026-53143,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104677
+Red Hat update for kernel,CVE-2026-53329,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104677
+Red Hat update for kernel,CVE-2026-64219,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104677
+Red Hat update for kernel,CVE-2026-97991,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104088
+Red Hat update for kernel,CVE-2026-97427,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-90294,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-97497,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-98281,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-92495,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-89965,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-72049,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-72099,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104677
+Red Hat update for kernel,CVE-2026-97496,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-97495,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-97493,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-97422,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-97425,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-46149,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104679
+Red Hat update for kernel,CVE-2026-98549,7.4,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102167
+https://access.redhat.com/errata/RHSA-2026:104677"
+Red Hat update for kernel,CVE-2026-89476,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-98614,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-98108,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-89477,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-97524,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-90414,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-90413,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-97417,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104679
+Red Hat update for kernel,CVE-2026-89563,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-72405,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-72383,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-99662,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-99659,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-63884,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104677
+Red Hat update for kernel,CVE-2026-43206,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104677
+Red Hat update for kernel,CVE-2026-53356,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104677
+Red Hat update for kernel,CVE-2026-53062,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104677
+Red Hat update for kernel,CVE-2026-45878,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104677
+Red Hat update for kernel,CVE-2026-45991,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104677
+Red Hat update for kernel,CVE-2026-63879,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104677
+Red Hat update for kernel,CVE-2026-99227,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-74446,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-74641,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104679
+Red Hat update for kernel,CVE-2026-72255,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104679
+Red Hat update for kernel,CVE-2026-99362,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104677
+https://access.redhat.com/errata/RHSA-2026:104958"
+Red Hat update for kernel,CVE-2026-43051,8.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104679
+Red Hat update for kernel,CVE-2026-68125,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-72061,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-72051,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-98171,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-72053,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102167
+https://access.redhat.com/errata/RHSA-2026:104852"
+Red Hat update for kernel,CVE-2026-89972,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104677
+Red Hat update for kernel,CVE-2026-53374,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104677
+Red Hat update for kernel,CVE-2026-68470,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104088
+Red Hat update for kernel,CVE-2026-98374,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-64313,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-72499,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-72500,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-68140,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104679
+Red Hat update for kernel,CVE-2026-68432,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104679
+Red Hat update for kernel,CVE-2026-63829,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104679
+Red Hat update for kernel,CVE-2026-64551,9.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-64320,9.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104679
+Red Hat update for kernel,CVE-2026-63830,9.4,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-68161,9.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2025-68192,9.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-89478,9.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-74597,9.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-74394,9.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-72084,9.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel,CVE-2026-63888,9.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104679
+Red Hat update for kernel,CVE-2026-63887,9.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104679
+Red Hat update for kernel,CVE-2026-74556,9.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104679
+Red Hat update for kernel,CVE-2026-89843,not available,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104852
+Red Hat update for kernel,CVE-2026-97494,not available,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102167
+Red Hat update for kernel-rt,CVE-2026-80951,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:103219
+Red Hat update for kernel-rt,CVE-2026-74510,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:103219
+Red Hat update for kernel-rt,CVE-2024-49952,7.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:103219
+Red Hat update for kernel-rt,CVE-2026-72129,9.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:103219
+https://access.redhat.com/errata/RHSA-2026:104679"
+Red Hat update for kpatch-patch-5_14_0,CVE-2026-68476,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104965
+https://access.redhat.com/errata/RHSA-2026:104968"
+Red Hat update for kpatch-patch-5_14_0,CVE-2026-53000,7.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104965
+https://access.redhat.com/errata/RHSA-2026:104968"
+Red Hat update for kpatch-patch-5_14_0,CVE-2026-53002,9.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104965
+https://access.redhat.com/errata/RHSA-2026:104968
+https://access.redhat.com/errata/RHSA-2026:104970
+https://access.redhat.com/errata/RHSA-2026:104971"
+Red Hat update for kpatch-patch-5_14_0,CVE-2026-74669,9.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104679
+https://access.redhat.com/errata/RHSA-2026:104965
+https://access.redhat.com/errata/RHSA-2026:104968"
+Red Hat update for kpatch-patch-5_14_0,CVE-2026-80714,9.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104679
+https://access.redhat.com/errata/RHSA-2026:104965
+https://access.redhat.com/errata/RHSA-2026:104968"
+Red Hat update for libgsf,CVE-2026-116124,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102159
+https://access.redhat.com/errata/RHSA-2026:102160
+https://access.redhat.com/errata/RHSA-2026:102161"
+Red Hat update for libXi,CVE-2026-93542,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102908
+Red Hat update for libXi,CVE-2026-93541,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102908
+Red Hat update for libXi,CVE-2026-93543,7.4,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102908
+Red Hat update for libXi,CVE-2026-109090,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102908
+Red Hat update for libXi,CVE-2026-109089,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102908
+Red Hat update for mariadb10.11,CVE-2026-86047,7.7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:103194
+https://access.redhat.com/errata/RHSA-2026:103237"
+Red Hat update for mariadb10.11,CVE-2026-102523,8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:103237
+Red Hat update for mariadb10.11,CVE-2026-107821,8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:103194
+https://access.redhat.com/errata/RHSA-2026:103237"
+Red Hat update for mariadb10.11,CVE-2026-107814,8.4,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:103194
+https://access.redhat.com/errata/RHSA-2026:103237"
+Red Hat update for mariadb10.11,CVE-2026-97380,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:103194
+https://access.redhat.com/errata/RHSA-2026:103237"
+Red Hat update for mariadb10.11,CVE-2026-85746,9.9,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:103194
+https://access.redhat.com/errata/RHSA-2026:103237"
+Red Hat update for mariadb10.11,CVE-2026-92262,9.9,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:103194
+https://access.redhat.com/errata/RHSA-2026:103237"
+Red Hat update for mysql:8.4,CVE-2026-101779,7,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101612,7,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101754,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101611,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101627,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101615,7.2,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101609,7.2,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101766,7.2,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101732,7.3,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101729,7.4,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101724,7.4,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101760,7.4,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101610,7.4,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101731,7.4,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101618,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101614,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101750,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101784,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101798,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101617,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101787,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101623,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101730,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101721,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101619,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101624,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101607,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101751,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101613,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101727,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101622,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101776,7,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101621,7,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101801,7,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101762,7,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101761,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101788,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101747,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101774,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101778,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101726,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101616,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101608,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101794,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101802,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101725,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101803,7.2,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101748,7.2,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101799,7.2,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101780,7.2,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101733,7.2,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-114953,7.2,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101728,7.3,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101789,7.3,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101795,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101800,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-127428,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101773,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-114950,7.2,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-114951,7.2,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-114949,7.2,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101775,7.4,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101797,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101796,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101679,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101772,8.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101771,8.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101770,8.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101785,8.3,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-101781,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for mysql:8.4,CVE-2026-114952,9.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104805
+Red Hat update for nginx,CVE-2026-113425,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:100750
+https://access.redhat.com/errata/RHSA-2026:100751
+https://access.redhat.com/errata/RHSA-2026:100753
+https://access.redhat.com/errata/RHSA-2026:100755
+https://access.redhat.com/errata/RHSA-2026:100756
+https://access.redhat.com/errata/RHSA-2026:100757
+https://access.redhat.com/errata/RHSA-2026:100769
+https://access.redhat.com/errata/RHSA-2026:100822"
+Red Hat update for nginx,CVE-2026-15176,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:100755
+https://access.redhat.com/errata/RHSA-2026:100756
+https://access.redhat.com/errata/RHSA-2026:100757
+https://access.redhat.com/errata/RHSA-2026:100769
+https://access.redhat.com/errata/RHSA-2026:100822"
+Red Hat update for nginx:1.26,CVE-2026-121810,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:100751
+https://access.redhat.com/errata/RHSA-2026:100757"
+Red Hat update for nginx:1.26,CVE-2026-60005,8.2,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:100755
+https://access.redhat.com/errata/RHSA-2026:100756
+https://access.redhat.com/errata/RHSA-2026:100757"
+Red Hat update for openssh,CVE-2026-106553,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102190
+https://access.redhat.com/errata/RHSA-2026:102191
+https://access.redhat.com/errata/RHSA-2026:102195"
+Red Hat update for openssh,CVE-2026-106583,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102190
+https://access.redhat.com/errata/RHSA-2026:102191
+https://access.redhat.com/errata/RHSA-2026:102195"
+Red Hat update for openssh,CVE-2026-106582,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102190
+https://access.redhat.com/errata/RHSA-2026:102191
+https://access.redhat.com/errata/RHSA-2026:102195"
+Red Hat update for openssh,CVE-2026-106552,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102190
+https://access.redhat.com/errata/RHSA-2026:102191
+https://access.redhat.com/errata/RHSA-2026:102195"
+Red Hat update for openssh,CVE-2026-106585,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102190
+https://access.redhat.com/errata/RHSA-2026:102191
+https://access.redhat.com/errata/RHSA-2026:102195"
+Red Hat update for php,CVE-2026-15353,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:100821
+https://access.redhat.com/errata/RHSA-2026:101252
+https://access.redhat.com/errata/RHSA-2026:101253
+https://access.redhat.com/errata/RHSA-2026:101337"
+Red Hat update for php,CVE-2026-129506,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:100821
+https://access.redhat.com/errata/RHSA-2026:101252
+https://access.redhat.com/errata/RHSA-2026:101253
+https://access.redhat.com/errata/RHSA-2026:101337"
+Red Hat update for php,CVE-2026-129292,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:100821
+https://access.redhat.com/errata/RHSA-2026:101252
+https://access.redhat.com/errata/RHSA-2026:101253
+https://access.redhat.com/errata/RHSA-2026:101337"
+Red Hat update for php,CVE-2026-6735,7,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:101337
+Red Hat update for php,CVE-2026-7261,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:101337
+Red Hat update for php,CVE-2026-129291,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:100821
+https://access.redhat.com/errata/RHSA-2026:101252
+https://access.redhat.com/errata/RHSA-2026:101253
+https://access.redhat.com/errata/RHSA-2026:101337"
+Red Hat update for php,CVE-2026-128090,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:100821
+https://access.redhat.com/errata/RHSA-2026:101252
+https://access.redhat.com/errata/RHSA-2026:101253
+https://access.redhat.com/errata/RHSA-2026:101337"
+Red Hat update for php,CVE-2026-91765,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:101337
+Red Hat update for php,CVE-2026-9672,8.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:101337
+Red Hat update for php,CVE-2026-126714,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:100821
+https://access.redhat.com/errata/RHSA-2026:101252
+https://access.redhat.com/errata/RHSA-2026:101253
+https://access.redhat.com/errata/RHSA-2026:101337"
+Red Hat update for php,CVE-2026-129496,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:100821
+https://access.redhat.com/errata/RHSA-2026:101252
+https://access.redhat.com/errata/RHSA-2026:101253
+https://access.redhat.com/errata/RHSA-2026:101337"
+Red Hat update for php,CVE-2026-6722,8.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:101337
+Red Hat update for php,CVE-2026-129538,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:100821
+https://access.redhat.com/errata/RHSA-2026:101252
+https://access.redhat.com/errata/RHSA-2026:101253
+https://access.redhat.com/errata/RHSA-2026:101337"
+Red Hat update for php:8.2,CVE-2026-115560,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:100821
+https://access.redhat.com/errata/RHSA-2026:101252
+https://access.redhat.com/errata/RHSA-2026:101253"
+Red Hat update for php:8.2,CVE-2026-129289,9.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:100821
+https://access.redhat.com/errata/RHSA-2026:101252
+https://access.redhat.com/errata/RHSA-2026:101253"
+Red Hat update for php:8.3,CVE-2026-129481,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:100821
+https://access.redhat.com/errata/RHSA-2026:101252"
+Red Hat update for php8.4,CVE-2026-129501,7,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:100821
+Red Hat update for postgresql18,CVE-2026-116313,7.2,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-120153,7.2,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-6467,7.2,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116325,8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-14661,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-120148,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116306,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-120144,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116330,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-120149,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116335,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116316,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-120142,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116320,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116319,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116304,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116307,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-120141,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-18447,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116332,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116315,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-120143,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-6460,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116314,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-120147,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-120139,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-120150,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-120151,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116318,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-120145,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116329,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116309,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116317,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116328,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116336,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116323,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for postgresql18,CVE-2026-116331,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104831
+https://access.redhat.com/errata/RHSA-2026:104854"
+Red Hat update for qt5-qtbase,CVE-2026-16762,not available,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104814
+https://access.redhat.com/errata/RHSA-2026:104815
+https://access.redhat.com/errata/RHSA-2026:104816"
+Red Hat update for qt5-qtdeclarative,CVE-2025-12385,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102398
+https://access.redhat.com/errata/RHSA-2026:102930"
+Red Hat update for ruby:2.5,CVE-2026-132825,7.4,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102883
+https://access.redhat.com/errata/RHSA-2026:102909
+https://access.redhat.com/errata/RHSA-2026:102928"
+Red Hat update for ruby:3.3,CVE-2026-97229,10,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102883
+https://access.redhat.com/errata/RHSA-2026:102909"
+Red Hat update for ruby:3.3,CVE-2026-110264,10,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102883
+https://access.redhat.com/errata/RHSA-2026:102909"
+Red Hat update for thunderbird,CVE-2026-124934,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124930,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124941,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124912,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124909,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124931,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124929,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124927,7.2,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124914,7.3,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124902,7.3,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-126132,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-126135,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124940,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124938,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124874,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-126134,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-126136,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124910,7,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124901,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-118019,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124939,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-118021,8.3,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124854,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124886,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124866,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124858,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124860,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124885,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124870,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124922,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124926,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124857,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-126133,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124942,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124863,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124869,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124877,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124895,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124948,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124882,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124892,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124872,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124880,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124893,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124868,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124894,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124875,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124879,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124951,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124915,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124907,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124924,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124876,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124896,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124884,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124898,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124887,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-118024,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124897,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124899,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124906,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124883,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124873,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124865,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124889,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124932,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124919,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124856,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124918,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124888,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124862,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-118007,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124881,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124890,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124891,8.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124917,9.6,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124861,9.6,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124864,9.6,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124855,9.6,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124859,9.6,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124903,9.6,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124853,9.6,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124933,not available,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124913,not available,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124905,not available,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for thunderbird,CVE-2026-124935,not available,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102170
+https://access.redhat.com/errata/RHSA-2026:102171
+https://access.redhat.com/errata/RHSA-2026:102172"
+Red Hat update for tigervnc,CVE-2026-93516,7.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102400
+https://access.redhat.com/errata/RHSA-2026:102402"
+Red Hat update for tigervnc,CVE-2026-93521,7.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102400
+https://access.redhat.com/errata/RHSA-2026:102402"
+Red Hat update for tigervnc,CVE-2026-93518,7.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102400
+https://access.redhat.com/errata/RHSA-2026:102402"
+Red Hat update for tigervnc,CVE-2026-93519,7.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102400
+https://access.redhat.com/errata/RHSA-2026:102402"
+Red Hat update for tigervnc,CVE-2026-88812,7.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102400
+https://access.redhat.com/errata/RHSA-2026:102402"
+Red Hat update for tigervnc,CVE-2026-93517,7.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102400
+https://access.redhat.com/errata/RHSA-2026:102402"
+Red Hat update for tigervnc,CVE-2026-93523,7.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102400
+https://access.redhat.com/errata/RHSA-2026:102402"
+Red Hat update for tigervnc,CVE-2026-93520,7.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102400
+https://access.redhat.com/errata/RHSA-2026:102402"
+Red Hat update for tomcat,CVE-2026-78383,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104827
+https://access.redhat.com/errata/RHSA-2026:104856
+https://access.redhat.com/errata/RHSA-2026:104857
+https://access.redhat.com/errata/RHSA-2026:104858"
+Red Hat update for tomcat,CVE-2026-79677,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104827
+https://access.redhat.com/errata/RHSA-2026:104856
+https://access.redhat.com/errata/RHSA-2026:104857
+https://access.redhat.com/errata/RHSA-2026:104858"
+Red Hat update for tomcat,CVE-2026-77791,7.5,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104827
+https://access.redhat.com/errata/RHSA-2026:104856
+https://access.redhat.com/errata/RHSA-2026:104857
+https://access.redhat.com/errata/RHSA-2026:104858"
+Red Hat update for tomcat,CVE-2026-101296,8.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104857
+https://access.redhat.com/errata/RHSA-2026:104858"
+Red Hat update for tomcat,CVE-2026-86350,9.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104827
+https://access.redhat.com/errata/RHSA-2026:104856
+https://access.redhat.com/errata/RHSA-2026:104857
+https://access.redhat.com/errata/RHSA-2026:104858"
+Red Hat update for tomcat,CVE-2026-101356,9.1,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104857
+https://access.redhat.com/errata/RHSA-2026:104858"
+Red Hat update for tomcat,CVE-2026-76183,9.8,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:104827
+https://access.redhat.com/errata/RHSA-2026:104856
+https://access.redhat.com/errata/RHSA-2026:104857
+https://access.redhat.com/errata/RHSA-2026:104858"
+Red Hat update for trustee-guest-components,CVE-2024-12224,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:105007
+Red Hat update for webkit2gtk3,CVE-2026-84359,7,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-106399,7,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-118319,7,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-93387,7,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-106379,7,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-102325,7,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-103629,7,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-113143,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102507
+Red Hat update for webkit2gtk3,CVE-2026-118322,7.1,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102507
+Red Hat update for webkit2gtk3,CVE-2026-106304,7.2,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102507
+Red Hat update for webkit2gtk3,CVE-2026-91740,7.3,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-91747,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-91733,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-95325,7.5,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102507
+Red Hat update for webkit2gtk3,CVE-2026-106247,8.3,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102507
+Red Hat update for webkit2gtk3,CVE-2026-106293,8.3,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102507
+Red Hat update for webkit2gtk3,CVE-2026-118354,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-119271,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-113106,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-118348,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-118351,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-85049,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-113140,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102507
+Red Hat update for webkit2gtk3,CVE-2026-113200,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102507
+Red Hat update for webkit2gtk3,CVE-2026-113315,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102507
+Red Hat update for webkit2gtk3,CVE-2026-113273,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102507
+Red Hat update for webkit2gtk3,CVE-2026-95331,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102507
+Red Hat update for webkit2gtk3,CVE-2026-113250,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102507
+Red Hat update for webkit2gtk3,CVE-2026-106245,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102507
+Red Hat update for webkit2gtk3,CVE-2026-113234,8.8,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:102507
+Red Hat update for webkit2gtk3,CVE-2026-119261,9.6,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat update for webkit2gtk3,CVE-2026-118340,9.6,,,,12/1 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:104850
+Red Hat xdg-desktop-portal Rejection Notice,CVE-2026-55888,8.2,,,,12/1 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:102164
+https://access.redhat.com/errata/RHSA-2026:102165
+https://access.redhat.com/errata/RHSA-2026:102166
+https://access.redhat.com/errata/RHSA-2026:102175
+https://access.redhat.com/errata/RHSA-2026:102177
+https://access.redhat.com/errata/RHSA-2026:102178
+https://access.redhat.com/errata/RHSA-2026:102179
+https://access.redhat.com/errata/RHSA-2026:102290"
