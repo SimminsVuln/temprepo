@@ -1,0 +1,268 @@
+﻿Record Type,Type,Value,Context,Original Source (Link),Name,Suspected/Confirmed,Reference,Hunt ID,Platform / Language,Objective,Query (copy/paste),Validation / caveat,MITRE Tactic,MITRE TTP ID,MITRE TTP Description
+IOC,IPv4,38.244.50.120,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,144.172.64.60,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,144.172.64.99,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,144.172.64.128,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,187.15.88.186,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,187.15.90.217,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,187.15.89.186,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,101.53.80.20,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,205.214.59.31,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,124.155.252.63,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,154.201.79.246,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,23.248.249.90,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,23.158.220.98,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,103.248.148.84,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,203.160.133.172,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,209.209.85.38,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,199.19.95.66,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,199.19.95.67,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,199.19.95.68,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,91.92.240.238,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,85.11.168.45,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,178.16.54.129,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,31.77.229.35,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,85.11.167.52,FBI November ARTEX FLASH; historical associated infrastructure; source also supplies machine-readable CSV.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,Domain,xcai.pro,FBI November ARTEX FLASH; suspected LLM API reseller; contextual only; not confirmed malicious C2.,https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,Domain (benign service),api.anthropic.com,"FBI lists as LLM API destination; legitimate provider, not a malicious IOC; context only.",https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,Domain (benign service),api.deepseek.com,"FBI lists as LLM API destination; legitimate provider, not a malicious IOC; context only.",https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,Domain (benign service),open.bigmodel.cn,"FBI lists as LLM API destination; legitimate provider, not a malicious IOC; context only.",https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,Domain (benign service),api.x.ai,"FBI lists as LLM API destination; legitimate provider, not a malicious IOC; context only.",https://ic3.gov/CSA/2026/261113.csv,,,,,,,,,,,
+IOC,IPv4,38.244.50.120,CrowdStrike observed ARTEX host used by unattributed South Korean financial-sector operator.,https://www.crowdstrike.com/en-us/blog/unknown-threat-a [truncated],,,,,,,,,,,
+IOC,IPv4,101.53.80.20,CrowdStrike reported proxy IP used in ARTEX-related activity; shared/reassignable infrastructure.,https://www.crowdstrike.com/en-us/blog/unknown-threat-a [truncated],,,,,,,,,,,
+IOC,IPv4,205.214.59.31,CrowdStrike reported proxy IP used in ARTEX-related activity; shared/reassignable infrastructure.,https://www.crowdstrike.com/en-us/blog/unknown-threat-a [truncated],,,,,,,,,,,
+IOC,IPv4,124.155.252.63,CrowdStrike reported proxy IP used in ARTEX-related activity; shared/reassignable infrastructure.,https://www.crowdstrike.com/en-us/blog/unknown-threat-a [truncated],,,,,,,,,,,
+IOC,IPv4,154.201.79.246,CrowdStrike reported proxy IP used in ARTEX-related activity; shared/reassignable infrastructure.,https://www.crowdstrike.com/en-us/blog/unknown-threat-a [truncated],,,,,,,,,,,
+IOC,IPv4,23.248.249.90,CrowdStrike reported proxy IP used in ARTEX-related activity; shared/reassignable infrastructure.,https://www.crowdstrike.com/en-us/blog/unknown-threat-a [truncated],,,,,,,,,,,
+IOC,IPv4,23.158.220.98,CrowdStrike reported proxy IP used in ARTEX-related activity; shared/reassignable infrastructure.,https://www.crowdstrike.com/en-us/blog/unknown-threat-a [truncated],,,,,,,,,,,
+IOC,IPv4,103.248.148.84,CrowdStrike reported proxy IP used in ARTEX-related activity; shared/reassignable infrastructure.,https://www.crowdstrike.com/en-us/blog/unknown-threat-a [truncated],,,,,,,,,,,
+IOC,IPv4,203.160.133.172,CrowdStrike reported proxy IP used in ARTEX-related activity; shared/reassignable infrastructure.,https://www.crowdstrike.com/en-us/blog/unknown-threat-a [truncated],,,,,,,,,,,
+IOC,IPv4,209.209.85.38,CrowdStrike reported proxy IP used in ARTEX-related activity; shared/reassignable infrastructure.,https://www.crowdstrike.com/en-us/blog/unknown-threat-a [truncated],,,,,,,,,,,
+IOC,Domain,xcai.pro,CrowdStrike: likely LLM API proxy/reseller used by operator; not confirmed malicious C2.,https://www.crowdstrike.com/en-us/blog/unknown-threat-a [truncated],,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),103.158.45.246,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),185.152.181.15,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),193.86.97.83,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),220.134.98.202,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),80.78.226.43,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),109.120.37.30,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),185.160.21.61,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),193.86.97.86,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),220.174.100.46,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),81.177.186.247,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),109.237.233.52,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),185.19.2.152,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),193.86.97.89,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),220.83.251.183,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),84.245.108.83,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),112.120.34.17,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),185.25.249.207,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),194.1.227.97,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),23.227.197.229,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),87.229.96.242,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),121.143.99.191,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),185.52.173.122,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),197.248.143.246,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),23.227.198.206,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),87.255.201.8,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),122.117.135.202,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),185.67.78.178,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),202.126.93.163,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),31.31.226.238,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),89.203.148.103,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),122.45.170.63,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),185.74.60.80,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),211.21.221.71,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),34.156.218.56,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),89.28.166.14,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),128.0.182.166,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),185.90.164.218,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),211.73.189.137,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),45.161.237.184,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),91.103.248.111,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),146.70.100.98,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),185.90.164.4,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),211.73.189.140,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),45.172.90.130,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),91.205.93.210,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),149.255.35.138,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),185.93.93.158,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),211.75.35.49,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),45.5.45.97,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),91.234.162.115,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),151.237.57.129,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),187.103.56.47,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),212.158.152.157,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),45.71.45.246,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),91.92.103.116,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),167.250.91.129,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),187.15.92.155,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),212.158.152.61,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),46.167.234.222,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),93.183.128.31,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),172.82.66.119,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),187.15.95.47,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),212.49.22.46,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),46.175.172.34,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),146.70.143.155,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),176.121.7.75,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),188.120.212.214,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),212.81.208.106,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),46.23.55.118,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),89.40.206.70,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),176.226.140.53,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),188.130.130.111,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),213.184.245.27,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),46.23.55.171,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),178.77.217.52,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),176.62.228.82,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),188.75.131.212,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),213.191.117.153,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),46.33.102.18,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),181.188.202.22,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),176.62.229.206,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),188.75.152.58,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),213.81.174.19,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),49.238.57.250,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),193.228.206.214,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),177.129.204.54,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),189.1.185.123,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),216.183.125.200,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),59.126.49.238,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),193.86.97.133,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),177.52.118.155,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),190.47.106.10,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),216.183.125.201,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),60.249.180.219,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),220.132.193.35,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),178.72.246.229,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),191.187.225.252,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),220.117.140.186,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),66.165.246.73,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),220.133.207.128,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),80.250.56.25,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4 (broader agentic AI),80.253.237.154,"FBI Dec 5: historical SI-enabled attack infrastructure, including ARTEX and other frameworks; not ARTEX-exclusive.",https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,HTTP User-Agent,artex-auth-pentest,FBI Dec 5 ARTEX example fingerprint; may be spoofed.,https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,HTTP User-Agent substring,artex,FBI Dec 5: potential ARTEX fingerprint; non-unique.,https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,,,,
+IOC,IPv4,144.172.64.128,Microsoft Storm-0940: ConnectWise application sign-ins / Graph activity; 144.172.64.99 also password spraying.,https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-su [truncated],,,,,,,,,,,
+IOC,IPv4,144.172.64.99,Microsoft Storm-0940: ConnectWise application sign-ins / Graph activity; 144.172.64.99 also password spraying.,https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-su [truncated],,,,,,,,,,,
+IOC,IPv4,144.172.64.60,Microsoft Storm-0940: ConnectWise application sign-ins / Graph activity; 144.172.64.99 also password spraying.,https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-su [truncated],,,,,,,,,,,
+IOC,IPv4,187.15.88.186,Microsoft Storm-0940: VPN IPs used for Graph access via compromised apps; relevant Oct 15-16.,https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-su [truncated],,,,,,,,,,,
+IOC,IPv4,187.15.90.217,Microsoft Storm-0940: VPN IPs used for Graph access via compromised apps; relevant Oct 15-16.,https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-su [truncated],,,,,,,,,,,
+IOC,IPv4,187.15.89.186,Microsoft Storm-0940: VPN IPs used for Graph access via compromised apps; relevant Oct 15-16.,https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-su [truncated],,,,,,,,,,,
+IOC,HTTP User-Agent,Python-urllib/3.12,Microsoft Storm-0940: observed sign-in and Graph activity via compromised ConnectWise apps; dual-use string.,https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-su [truncated],,,,,,,,,,,
+IOC,IPv4 (related agentic AI),199.19.77.84,"Microsoft observed Service principal credential abuse and Azure data/secret access; broader agentic campaign, not proven ARTEX-exclusive.",https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and- [truncated],,,,,,,,,,,
+IOC,IPv4 (related agentic AI),199.19.77.18,"Microsoft observed Tor exit IP used in related credential abuse; shared exit node; broader agentic campaign, not proven ARTEX-exclusive.",https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and- [truncated],,,,,,,,,,,
+IOC,IPv4 (related agentic AI),65.87.223.26,"Microsoft observed Web exploitation and App Service token attempts; broader agentic campaign, not proven ARTEX-exclusive.",https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and- [truncated],,,,,,,,,,,
+IOC,IPv4 (related agentic AI),157.22.126.128,"Microsoft observed Reconnaissance of Azure AI workloads; broader agentic campaign, not proven ARTEX-exclusive.",https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and- [truncated],,,,,,,,,,,
+IOC,IPv4,199.19.95.66,Microsoft Storm-3358: WISP C2 node.,https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-fi [truncated],,,,,,,,,,,
+IOC,IPv4,199.19.95.67,Microsoft Storm-3358: WISP C2 node.,https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-fi [truncated],,,,,,,,,,,
+IOC,IPv4,199.19.95.68,Microsoft Storm-3358: WISP C2 node.,https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-fi [truncated],,,,,,,,,,,
+IOC,IPv4,91.92.240.238,Microsoft Storm-3358: ARTEX or C2 server; verify historical association and current ownership.,https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-fi [truncated],,,,,,,,,,,
+IOC,IPv4,85.11.168.45,Microsoft Storm-3358: ARTEX or C2 server; verify historical association and current ownership.,https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-fi [truncated],,,,,,,,,,,
+IOC,IPv4,178.16.54.129,Microsoft Storm-3358: ARTEX or C2 server; verify historical association and current ownership.,https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-fi [truncated],,,,,,,,,,,
+IOC,IPv4,31.77.229.35,Microsoft Storm-3358: ARTEX or C2 server; verify historical association and current ownership.,https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-fi [truncated],,,,,,,,,,,
+IOC,IPv4,85.11.167.52,Microsoft Storm-3358: ARTEX or C2 server; verify historical association and current ownership.,https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-fi [truncated],,,,,,,,,,,
+IOC,HTTP User-Agent,artex-enrich/*,Microsoft: ARTEX web-asset enrichment HTTP requests; may be changed or spoofed.,https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai- [truncated],,,,,,,,,,,
+IOC,HTTP User-Agent,norma/*,Microsoft: ARTEX agent web-fetch requests; may be changed or spoofed.,https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai- [truncated],,,,,,,,,,,
+IOC,IPv4,85.202.161.25,Sophos: Primary ARTEX operational host and exposed campaign directory.,https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign,,,,,,,,,,,
+IOC,IPv4,45.249.89.172,Sophos: Second operator-controlled ARTEX gateway with AdaptixC2 characteristics.,https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign,,,,,,,,,,,
+IOC,Domain (FS-ISAC reported),euploading.com,"FS-ISAC member submission reportedly listed this domain in ARTEX-related activity, as documented in ARTEX_IOCs.xls; Original FS-ISAC member-submission URL unavailable; provenance noted in ARTEX_IOCs.xlsx",,,,,,,,,,,,
+Threat Actor,,,Microsoft attributes ARTEX-enabled global targeting and ConnectWise supply-chain abuse to this China-state-aligned actor,,Storm-0940,Confirmed,https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-su [truncated],,,,,,,,
+Threat Actor,,,Microsoft observed Cambodia-based financially motivated actor using ARTEX against financial organizations; WISP/vshell [remaining text unclear],,Storm-3358,Confirmed,https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-fi [truncated],,,,,,,,
+Threat Actor,,,Microsoft reports observed integration of ARTEX by this actor; campaign-specific indicators not established in this report.,,Onyx Sleet,Confirmed,https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai- [truncated],,,,,,,,
+Threat Actor,,,Microsoft reports observed integration of ARTEX by this actor; campaign-specific indicators not established in this report.,,Pearl Sleet,Confirmed,https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai- [truncated],,,,,,,,
+Threat Actor,,,Microsoft reports observed integration of ARTEX by this actor; campaign-specific indicators not established in this report.,,Crystal Typhoon,Confirmed,https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai- [truncated],,,,,,,,
+Threat Actor,,,Microsoft reports observed integration of ARTEX by this actor; campaign-specific indicators not established in this report.,,Salt Typhoon,Confirmed,https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai- [truncated],,,,,,,,
+Threat Actor,,,"CrowdStrike observed ARTEX use; actor identity unconfirmed, likely Chinese-speaking and financially motivated [truncated]",,Unattributed South Korean financial-sector actor,Confirmed,https://www.crowdstrike.com/en-us/blog/unknown-threat-a [truncated],,,,,,,,
+Threat Actor,,,Sophos directly observed ARTEX campaign infrastructure; actor identity and motivation unconfirmed.,,Unattributed Sophos financial campaign operator,Confirmed,https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign,,,,,,,,
+Threat Actor,,,FBI documented ARTEX-enabled intrusions by multiple actors; no single group attribution.,,Unattributed FBI-reported ARTEX operators,Confirmed,https://www.ic3.gov/CSA/2026/261113.pdf,,,,,,,,
+Threat Actor,,,FBI covers ARTEX and other agentic frameworks; attribution of individual infrastructure to ARTEX users is not established.,,Unattributed FBI Dec 5 SI-enabled actors,Suspected,https://www.ic3.gov/PSA/2026/PSA261205,,,,,,,,
+Threat Actor,,,Microsoft observed agentic AI offensive tooling and related credential abuse; ARTEX-specific attribution for all IPs not established.,,Unattributed Microsoft exposed-secrets campaign,Suspected,https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and- [truncated],,,,,,,,
+Hunt Query,,,,,,,,H01,Sentinel KQL,HTTP ARTEX User-Agent,"CommonSecurityLog
+| where TimeGenerated > ago(90d)
+| extend UA = tostring(coalesce(RequestClientApplication, AdditionalExtensions))
+| where UA contains ""artex"" or UA contains ""norma/""
+| project TimeGenerated, SourceIP, DestinationIP, RequestURL, UA, DeviceAction",Requires WAF/proxy HTTP User-Agent field mapping; validate AdditionalExtensions parsing.,,,
+Hunt Query,,,,,,,,H02,Sentinel KQL,Known external IP sweep,"let iocs = dynamic([""38.244.50.120"",""85.202.161.25"",""45.249.89.172"",""199.19.95.66"",""199.19.95.67"",""199.19.95.68""]);
+CommonSecurityLog
+| where TimeGenerated > ago(90d)
+| where SourceIP in (iocs) or DestinationIP in (iocs)
+| project TimeGenerated, SourceIP, DestinationIP, DestinationPort, DeviceAction, SentBytes, ReceivedBytes","Starter subset only; expand from IOC tab, separate direct ARTEX from broader agentic AI IPs.",,,
+Hunt Query,,,,,,,,H03,Defender XDR KQL,Web server shell execution,"DeviceProcessEvents
+| where Timestamp > ago(90d)
+| where InitiatingProcessFileName in~ (""w3wp.exe"",""nginx"",""apache2"",""httpd"",""java"",""php-fpm"")
+| where FileName in~ (""cmd.exe"",""powershell.exe"",""pwsh.exe"",""bash"",""sh"",""curl"",""wget"")
+| project Timestamp, DeviceName, FileName, ProcessCommandLine, InitiatingProcessFileName, InitiatingProcessCommandLine",Correlate process activity with preceding WAF requests and legitimate maintenance.,,,
+Hunt Query,,,,,,,,H04,Defender XDR KQL,SQL Server spawning shells,"DeviceProcessEvents
+| where Timestamp > ago(90d)
+| where InitiatingProcessFileName =~ ""sqlservr.exe""
+| where FileName in~ (""cmd.exe"",""powershell.exe"",""pwsh.exe"",""bash"",""sh"")
+| project Timestamp, DeviceName, FileName, ProcessCommandLine, AccountName",Proxy for xp_cmdshell; confirm SQL statement in audit/Extended Events.,,,
+Hunt Query,,,,,,,,H05,Sentinel KQL,Password spray,"SigninLogs
+| where TimeGenerated > ago(30d) and ResultType != ""0""
+| summarize Failures=count(), Users=dcount(UserPrincipalName) by IPAddress, bin(TimeGenerated,15m)
+| where Failures >= 20 and Users >= 10
+| order by Failures desc","Heuristic threshold, not an ARTEX fingerprint; pivot to successful sign-ins.",,,
+Hunt Query,,,,,,,,H06,Sentinel KQL,Service principal credential additions,"AuditLogs
+| where TimeGenerated > ago(90d)
+| where OperationName has_any (""Add service principal credentials"",""Update application"",""Add application password"")
+| project TimeGenerated, OperationName, Result, InitiatedBy, TargetResources, CorrelationId",Tenant audit operation labels vary; confirm event names and authorization.,,,
+Hunt Query,,,,,,,,H07,Defender XDR KQL,Suspicious Linux executable staging,"DeviceFileEvents
+| where Timestamp > ago(90d)
+| where FolderPath startswith ""/tmp/"" and FileName startswith "".""
+| project Timestamp, DeviceName, FileName, FolderPath, SHA256, InitiatingProcessFileName",Behavioral heuristic; review executable permissions and execution; do not attribute filename alone.,,,
+Hunt Query,,,,,,,,H08,Defender XDR KQL,Outbound contact to published ARTEX IPs,"let iocs = dynamic([""38.244.50.120"",""85.202.161.25"",""45.249.89.172""]);
+DeviceNetworkEvents
+| where Timestamp > ago(90d)
+| where RemoteIP in (iocs)
+| project Timestamp, DeviceName, RemoteIP, RemotePort, InitiatingProcessFileName, InitiatingProcessCommandLine","Historical ARTEX operational hosts; verify traffic direction, timestamps and current ownership.",,,
+Hunt Query,,,,,,,,H09,Falcon LogScale FQL,Web server spawned shell,"#event_simpleName=ProcessRollup2
+| ParentBaseFileName=/(w3wp.exe|nginx|httpd|apache2|java)/i
+| FileName=/(cmd.exe|powershell.exe|bash|sh|curl|wget)/i
+| table([@timestamp, aid, ComputerName, ParentBaseFileName, FileName, CommandLine])",Falcon LogScale syntax; adapt fields to your schema.,,,
+Hunt Query,,,,,,,,H10,Falcon LogScale FQL,Published ARTEX IP connection,"#event_simpleName=NetworkConnectIP4
+| RemoteAddressIP4=/^(38\.244\.50\.120|85\.202\.161\.25|45\.249\.89\.172)$/
+| table([@timestamp, aid, ComputerName, RemoteAddressIP4, RemotePort, ContextBaseFileName])",Validate actual Falcon network event fields and connection direction.,,,
+Hunt Query,,,,,,,,H11,Falcon LogScale FQL,ARTEX User-Agent in HTTP telemetry,"UserAgent=/(artex|norma\/)/i
+| groupBy([UserAgent], function=count())",Requires an HTTP telemetry dataset with UserAgent field; endpoint-only Falcon events may not carry HTTP headers.,,,
+Hunt Query,,,,,,,,H12,Falcon LogScale FQL,Cloud or web reconnaissance process activity,"#event_simpleName=ProcessRollup2
+| CommandLine=/(curl|wget|nmap|masscan|subfinder|httpx)/i
+| table([@timestamp, aid, ComputerName, FileName, CommandLine, ParentBaseFileName])","Broad dual-use hunting hypothesis, not ARTEX-specific; review context and approved scanning.",,,
+TTP,,,,,,,,,,,,,Initial Access,T1190,"Exploit Public-Facing Application
+Adversaries may exploit vulnerabilities or misconfigurations in internet-facing applications, services, databases, or network devices to gain initial access."
+TTP,,,,,,,,,,,,,Execution,T1059.004,"Command and Scripting Interpreter: Unix Shell
+Adversaries may abuse Unix shell commands and scripts, including sh and bash, to execute actions on Linux, macOS, or ESXi systems."
+TTP,,,,,,,,,,,,,Execution,T1059.006,"Command and Scripting Interpreter: Python
+Adversaries may abuse Python commands or scripts for execution, either interactively, through script files, or as compiled binaries."
+TTP,,,,,,,,,,,,,Persistence,T1098,"Account Manipulation
+Adversaries may manipulate accounts to maintain or elevate access, including changing credentials, permissions, or group memberships."
+TTP,,,,,,,,,,,,,Persistence,T1136,"Create Account
+Adversaries may create local, domain, cloud, or application accounts to establish secondary credentialed access and maintain persistence."
+TTP,,,,,,,,,,,,,Persistence,T1078,"Valid Accounts
+Adversaries may obtain and abuse existing account credentials to access systems, bypass controls, maintain access, or elevate privileges."
+TTP,,,,,,,,,,,,,Persistence,T1505.003,"Server Software Component: Web Shell
+Adversaries may place web shells on accessible web servers to establish persistent access and execute commands through the compromised server."
+TTP,,,,,,,,,,,,,Persistence,T1505,"Server Software Component
+Adversaries may abuse legitimate extensibility features in enterprise server software to install malicious components and maintain persistent access."
+TTP,,,,,,,,,,,,,Privilege Escalation,T1098,"Account Manipulation
+Adversaries may manipulate accounts to maintain or elevate access, including changing credentials, permissions, or group memberships."
+TTP,,,,,,,,,,,,,Privilege Escalation,T1078,"Valid Accounts
+Adversaries may obtain and abuse existing account credentials to access systems, bypass controls, maintain access, or elevate privileges."
+TTP,,,,,,,,,,,,,Privilege Escalation,T1078,"Exploitation for Privilege Escalation
+Adversaries may exploit software vulnerabilities in an attempt to elevate privileges."
+TTP,,,,,,,,,,,,,Stealth,T1078,"Valid Accounts
+Adversaries may obtain and abuse existing account credentials to access systems, bypass controls, maintain access, or elevate privileges."
+TTP,,,,,,,,,,,,,Credential Access,T1110.003,"Brute Force: Password Spraying
+Adversaries may try one or a small number of common passwords across many accounts to obtain valid credentials while reducing the chance of account lockout."
+TTP,,,,,,,,,,,,,Collection,T1213.006,"Data from Information Repositories: Databases
+Adversaries may query on-premises or cloud-hosted databases to collect valuable information."
+TTP,,,,,,,,,,,,,Collection,T1114,"Email Collection
+Adversaries may collect or forward email from mail servers or clients to obtain sensitive information or insight into response activities."
+TTP,,,,,,,,,,,,,Command and Control,T1105,"Ingress Tool Transfer
+Adversaries may transfer tools or files from an external system into a compromised environment, including through command-and-control channels or alternate protocols."
+TTP,,,,,,,,,,,,,Lateral Movement,T1550.001,"Use Alternate Authentication Material: Application Access Token
+Adversaries may use stolen application access tokens to bypass normal authentication and access restricted accounts, information, or services."
+TTP,,,,,,,,,,,,,Impact,T1565.001,"Data Manipulation: Stored Data Manipulation
+Adversaries may insert, delete, or modify data at rest to influence outcomes, disrupt business processes, alter understanding, or conceal activity."
+TTP,,,,,,,,,,,,,Impact,T1657,"Financial Theft
+Adversaries may steal monetary resources through technical theft, fraud, extortion, social engineering, or other financially motivated activity."
