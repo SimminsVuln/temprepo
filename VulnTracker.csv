@@ -1,452 +1,172 @@
 Title,cve_ids,cvss_v3,"Risk,Score",QID,Detection,Comment,https://lists.apache.org/thread/fgggbv3sjjqw7p6q0j88gspt9b2rb728
-NGINX Open Source / NGINX Ingress Controller ngx_http_core_module Information Disclosure Vulnerability,CVE-2026-141133,5.3,,,,12/10 CH - No Exploit/POC Known,https://my.f5.com/manage/s/article/K000163956
-F5 Multiple BIG-IP Products OpenSSH Security Bypass Vulnerability,CVE-2026-59999,5.9,,,,12/10 CH - No Exploit/POC Known,https://my.f5.com/manage/s/article/K000164549
-F5 Multiple BIG-IP Products OpenSSH Denial of Service Vulnerability,CVE-2026-60000,3.7,,,,12/10 CH - No Exploit/POC Known,https://my.f5.com/manage/s/article/K000164550
-F5 Multiple Products OpenSSH Data Manipulation Vulnerability,CVE-2026-59996,4.2,,,,12/10 CH - No Exploit/POC Known,https://my.f5.com/manage/s/article/K000164552
-GitLab Multiple Vulnerabilities,CVE-2026-141365,5.3,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-135063,4.3,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-104903,3.7,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-13349,6.5,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-137111,7.6,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-144707,5.4,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-107339,4.3,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-109113,8.5,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-137125,4.3,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-137112,6.5,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-92884,5.4,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-108091,4.3,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-140331,4.3,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-145260,5.3,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-102431,4.3,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-137811,4.3,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-103689,3.7,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-100167,6.5,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-110942,4.8,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-139868,2.7,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-108294,4.3,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-146781,4.3,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-102494,4.3,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-1006,6.5,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-141181,5.3,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-18735,4.3,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-144987,3.5,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-137740,5.4,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-GitLab Multiple Vulnerabilities,CVE-2026-144986,3.1,,,,12/10 CH - No Exploit/POC Known,https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147115,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147071,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147037,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147125,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147120,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147069,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147056,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147059,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147070,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147038,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147052,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147132,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147044,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147031,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147086,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147085,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147096,6.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147041,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147089,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147111,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147116,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147036,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147073,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147046,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147035,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147090,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147133,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147095,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147039,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147121,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147136,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147047,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147025,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147030,9.6,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147129,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147100,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147027,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147112,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147080,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147050,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147102,6.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147707,7.5,,,,12/10 CH - No Exploit/POC Known,https://www.mozilla.org/en-US/security/advisories/mfsa2026-140
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147131,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147079,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147028,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147134,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147126,4.2,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147135,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147114,6.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147026,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147123,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147094,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147130,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147045,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147049,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147068,9.6,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147101,6.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147075,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147042,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147033,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147078,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147051,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147084,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147107,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147092,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147060,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147077,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147054,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147706,4.3,,,,12/10 CH - No Exploit/POC Known,https://www.mozilla.org/en-US/security/advisories/mfsa2026-140
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147066,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147053,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147029,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147110,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147103,6.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147141,6.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-139
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147072,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147122,6.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147074,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147058,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147067,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147081,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147082,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147118,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147705,7.5,,,,12/10 CH - No Exploit/POC Known,https://www.mozilla.org/en-US/security/advisories/mfsa2026-140
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147137,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147091,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147062,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147128,6.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147098,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147087,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147083,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147076,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147108,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147093,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147124,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147117,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147104,6.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147113,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147040,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147057,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147034,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147703,7.5,,,,12/10 CH - No Exploit/POC Known,https://www.mozilla.org/en-US/security/advisories/mfsa2026-140
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147704,7.5,,,,12/10 CH - No Exploit/POC Known,https://www.mozilla.org/en-US/security/advisories/mfsa2026-140
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147063,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147065,9.6,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147055,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147097,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147061,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147064,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147119,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147088,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147043,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147109,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147048,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147032,8.8,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-137
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147106,6.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147099,7.5,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-138
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-Mozilla Thunderbird Multiple Vulnerabilities,CVE-2026-147127,4.2,,,,12/10 CH - No Exploit/POC Known,"https://www.mozilla.org/en-US/security/advisories/mfsa2026-136
-https://www.mozilla.org/en-US/security/advisories/mfsa2026-140"
-F5 BIG-IP Access Policy Manager (APM) VDI Arbitrary Code Execution Vulnerability,CVE-2026-145717,9.8,,,,"12/10 CH - Exploitation detected, reaching out to validate impact",https://my.f5.com/manage/s/article/K000163963
-Adobe Dreamweaver CC Multiple Vulnerabilities,CVE-2026-141163,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/dreamweaver/apsb26-224.html
-Adobe Dreamweaver CC Multiple Vulnerabilities,CVE-2026-141169,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/dreamweaver/apsb26-224.html
-Adobe Dreamweaver CC Multiple Vulnerabilities,CVE-2026-141166,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/dreamweaver/apsb26-224.html
-Adobe Dreamweaver CC Multiple Vulnerabilities,CVE-2026-141161,8.6,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/dreamweaver/apsb26-224.html
-Adobe Dreamweaver CC Multiple Vulnerabilities,CVE-2026-141162,8.6,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/dreamweaver/apsb26-224.html
-Adobe Dreamweaver CC Multiple Vulnerabilities,CVE-2026-141168,9.3,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/dreamweaver/apsb26-224.html
-Adobe Dreamweaver CC Multiple Vulnerabilities,CVE-2026-141165,9.6,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/dreamweaver/apsb26-224.html
-Adobe Dreamweaver CC Multiple Vulnerabilities,CVE-2026-141167,7.9,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/dreamweaver/apsb26-224.html
-Adobe Dreamweaver CC Multiple Vulnerabilities,CVE-2026-141474,3.6,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/dreamweaver/apsb26-224.html
-Adobe Dreamweaver CC Multiple Vulnerabilities,CVE-2026-141160,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/dreamweaver/apsb26-224.html
-Adobe Dreamweaver CC Multiple Vulnerabilities,CVE-2026-141164,4.9,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/dreamweaver/apsb26-224.html
-Adobe Dreamweaver CC Multiple Vulnerabilities,CVE-2026-141475,9.3,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/dreamweaver/apsb26-224.html
-Adobe Illustrator CC Multiple Vulnerabilities,CVE-2026-121321,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/illustrator/apsb26-207.html
-Adobe Illustrator CC Multiple Vulnerabilities,CVE-2026-121317,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/illustrator/apsb26-207.html
-Adobe Illustrator CC Multiple Vulnerabilities,CVE-2026-121319,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/illustrator/apsb26-207.html
-Adobe Illustrator CC Multiple Vulnerabilities,CVE-2026-121325,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/illustrator/apsb26-207.html
-Adobe Illustrator CC Multiple Vulnerabilities,CVE-2026-121327,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/illustrator/apsb26-207.html
-Adobe Illustrator CC Multiple Vulnerabilities,CVE-2026-121331,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/illustrator/apsb26-207.html
-Adobe Illustrator CC Multiple Vulnerabilities,CVE-2026-121323,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/illustrator/apsb26-207.html
-Adobe Illustrator CC Multiple Vulnerabilities,CVE-2026-121315,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/illustrator/apsb26-207.html
-Adobe InDesign CC Multiple Arbitrary Code Execution Vulnerabilities,CVE-2026-130534,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/indesign/apsb26-186.html
-Adobe InDesign CC Multiple Arbitrary Code Execution Vulnerabilities,CVE-2026-121303,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/indesign/apsb26-186.html
-Adobe InDesign CC Multiple Arbitrary Code Execution Vulnerabilities,CVE-2026-130535,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/indesign/apsb26-186.html
-Adobe InDesign CC Multiple Arbitrary Code Execution Vulnerabilities,CVE-2026-130538,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/indesign/apsb26-186.html
-Cisco Secure Email Gateway AsyncOS Anti-Spam Engine Arbitrary Code Execution Vulnerability,CVE-2026-131530,9.8,,,,12/10 CH - No Exploit/POC Known,https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW
-Adobe Experience Manager Multiple Arbitrary Code Execution Vulnerabilities,CVE-2026-141500,9,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/experience-manager/apsb26-236.html
-Adobe Experience Manager Multiple Arbitrary Code Execution Vulnerabilities,CVE-2026-141501,9.9,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/experience-manager/apsb26-236.html
-Adobe Bridge LTS Multiple Information Disclosure Vulnerabilities,CVE-2026-138013,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/bridge/apsb26-226.html
-Adobe Bridge LTS Multiple Information Disclosure Vulnerabilities,CVE-2026-138016,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/bridge/apsb26-226.html
-Adobe InCopy / Adobe InCopy LTS Multiple Out-Of-Bounds Memory Access Vulnerabilities,CVE-2026-130532,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/incopy/apsb26-177.html
-Adobe InCopy / Adobe InCopy LTS Multiple Out-Of-Bounds Memory Access Vulnerabilities,CVE-2026-130533,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/incopy/apsb26-177.html
-Adobe Animate 2024 Arbitrary Code Execution Vulnerability,CVE-2026-114938,8.1,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/animate/apsb26-208.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140151,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140200,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140192,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140215,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140208,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140146,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140140,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140178,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-138020,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140143,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140164,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140195,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140209,8.6,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-138017,8.6,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140157,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-138022,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-138018,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140185,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140061,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140169,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140198,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140149,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140172,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140206,4.3,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140141,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140154,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140161,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140137,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140158,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140210,7.3,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140188,5.5,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140203,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Adobe Acrobat / Adobe Acrobat Reader Multiple Vulnerabilities,CVE-2026-140167,7.8,,,,12/10 CH - No Exploit/POC Known,https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
-Palo Alto Pan-OS: Improper Signature Validation,CVE-2026-0342,7.5,,,,"12/10 CH - Exploitation detected, reaching out to validate impact",https://security.paloaltonetworks.com/CVE-2026-0342
+Red Hat update for gegl,CVE-2026-18300,7.8,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:111501
+https://access.redhat.com/errata/RHSA-2026:111506"
+Red Hat update for kernel,CVE-2026-89970,8.1,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111509
+Red Hat update for kernel,CVE-2026-139120,7,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111509
+Red Hat update for kernel,CVE-2026-89480,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111509
+Red Hat update for kernel,CVE-2026-52929,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111509
+Red Hat update for kernel,CVE-2026-64313,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111509
+Red Hat update for kernel,CVE-2026-90011,8.1,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111509
+Red Hat update for kernel,CVE-2026-72083,9.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111509
+Red Hat update for kernel,CVE-2026-90315,7,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111509
+Red Hat update for kernel,CVE-2026-43020,7.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111662
+Red Hat update for kernel,CVE-2026-81003,7.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111662
+Red Hat update for kernel,CVE-2026-53246,9.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111662
+Red Hat update for kernel,CVE-2026-53254,8.1,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111662
+Red Hat update for kernel,CVE-2026-43493,9.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111662
+Red Hat update for kernel,CVE-2026-53224,9.1,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111662
+Red Hat update for kernel,CVE-2026-89846,7.1,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111662
+Red Hat update for gvisor-tap-vsock,CVE-2026-39834,9.1,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:110842
+https://access.redhat.com/errata/RHSA-2026:110846
+https://access.redhat.com/errata/RHSA-2026:110848
+https://access.redhat.com/errata/RHSA-2026:110850"
+Red Hat update for gvisor-tap-vsock,CVE-2026-39835,5.3,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:110842
+https://access.redhat.com/errata/RHSA-2026:110846
+https://access.redhat.com/errata/RHSA-2026:110848"
+Red Hat update for gvisor-tap-vsock,CVE-2026-46597,7.5,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:110842
+https://access.redhat.com/errata/RHSA-2026:110846
+https://access.redhat.com/errata/RHSA-2026:110848"
+Red Hat update for gvisor-tap-vsock,CVE-2026-78669,7.5,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:110842
+https://access.redhat.com/errata/RHSA-2026:110846
+https://access.redhat.com/errata/RHSA-2026:110848"
+Red Hat update for gvisor-tap-vsock,CVE-2026-46595,10,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:110842
+https://access.redhat.com/errata/RHSA-2026:110846
+https://access.redhat.com/errata/RHSA-2026:110848"
+Red Hat update for gvisor-tap-vsock,CVE-2026-39830,9.1,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:110842
+https://access.redhat.com/errata/RHSA-2026:110846
+https://access.redhat.com/errata/RHSA-2026:110848"
+Red Hat update for gvisor-tap-vsock,CVE-2026-39828,6.3,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:110842
+https://access.redhat.com/errata/RHSA-2026:110846
+https://access.redhat.com/errata/RHSA-2026:110848"
+Red Hat update for gvisor-tap-vsock,CVE-2026-39829,7.5,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:110842
+https://access.redhat.com/errata/RHSA-2026:110846
+https://access.redhat.com/errata/RHSA-2026:110848"
+Red Hat update for gvisor-tap-vsock,CVE-2026-42508,9.1,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:110842
+https://access.redhat.com/errata/RHSA-2026:110846
+https://access.redhat.com/errata/RHSA-2026:110848"
+Red Hat update for gvisor-tap-vsock,CVE-2026-39831,9.1,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:110842
+https://access.redhat.com/errata/RHSA-2026:110846
+https://access.redhat.com/errata/RHSA-2026:110848"
+Red Hat update for gvisor-tap-vsock,CVE-2026-42502,6.1,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:110842
+https://access.redhat.com/errata/RHSA-2026:110846"
+Red Hat update for dotnet10.0,CVE-2026-133296,3.7,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:112619
+https://access.redhat.com/errata/RHSA-2026:112623"
+Red Hat update for dotnet10.0,CVE-2026-133290,7.5,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:112619
+https://access.redhat.com/errata/RHSA-2026:112623"
+Red Hat update for dotnet10.0,CVE-2026-136567,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:112619
+Red Hat update for dotnet10.0,CVE-2026-133298,7.5,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:112619
+https://access.redhat.com/errata/RHSA-2026:112623"
+Red Hat update for dotnet10.0,CVE-2026-133291,5.3,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:112619
+https://access.redhat.com/errata/RHSA-2026:112623"
+Red Hat update for dotnet10.0,CVE-2026-136570,7.5,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:112619
+https://access.redhat.com/errata/RHSA-2026:112623"
+Red Hat update for dotnet10.0,CVE-2026-133301,5.9,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:112619
+https://access.redhat.com/errata/RHSA-2026:112623"
+Red Hat update for dotnet10.0,CVE-2026-136568,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:112619
+Red Hat update for dotnet10.0,CVE-2026-133299,5.3,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:112619
+https://access.redhat.com/errata/RHSA-2026:112623"
+Red Hat update for dotnet10.0,CVE-2026-133289,7.5,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:112619
+https://access.redhat.com/errata/RHSA-2026:112623"
+Red Hat update for dotnet10.0,CVE-2026-133285,7.5,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:112619
+https://access.redhat.com/errata/RHSA-2026:112623"
+Red Hat update for dotnet10.0,CVE-2026-136581,6.5,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:112619
+https://access.redhat.com/errata/RHSA-2026:112623"
+Red Hat update for dotnet10.0,CVE-2026-128145,7.5,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:112619
+https://access.redhat.com/errata/RHSA-2026:112623"
+Red Hat update for dotnet10.0,CVE-2026-133297,5.9,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:112619
+https://access.redhat.com/errata/RHSA-2026:112623"
+Red Hat update for dotnet10.0,CVE-2026-133284,7.4,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:112619
+https://access.redhat.com/errata/RHSA-2026:112623"
+Red Hat update for dotnet11.0,CVE-2026-133302,5.3,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:112623
+Red Hat update for dotnet11.0,CVE-2026-136572,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:112623
+Red Hat update for postgresql:15,CVE-2026-120139,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-120143,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-6467,7.2,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-116307,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-116314,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-120149,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-116315,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-116306,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-116330,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-120150,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-116309,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-116317,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-116319,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-116320,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-116335,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-116332,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-116323,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-120145,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-120148,8.1,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-120153,7.2,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-116304,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-116316,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-120151,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-116336,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-18447,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-120141,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-120147,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for postgresql:15,CVE-2026-116326,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110549
+Red Hat update for flatpak,CVE-2026-92162,7.1,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110477
+Red Hat update for kernel,CVE-2026-92511,7,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110464
+Red Hat update for kernel,CVE-2026-139657,7.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110464
+Red Hat update for kernel,CVE-2026-143050,7.4,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110464
+Red Hat update for kernel,CVE-2026-139131,7,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110464
+Red Hat update for kernel,CVE-2026-99915,7.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110464
+Red Hat update for kernel,CVE-2026-92508,7,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110464
+Red Hat update for osbuild-composer,CVE-2026-84445,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110659
+Red Hat update for wpa_supplicant,CVE-2026-78807,7.1,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110760
+Red Hat update for gvisor-tap-vsock,CVE-2026-25681,6.1,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-32280,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-97031,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-56862,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-56860,5.9,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-32281,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-25679,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-42499,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-94440,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-39821,9.6,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-27137,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-32283,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-78660,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-27145,6.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-78667,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-33818,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-33811,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-39820,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-27136,6.1,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-56853,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-56859,7.5,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-32282,6.4,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat update for gvisor-tap-vsock,CVE-2026-56858,6.1,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110842
+Red Hat maven:3.9 Rejection Notice,CVE-2026-102554,7.5,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:110596
+https://access.redhat.com/errata/RHSA-2026:110597"
+Red Hat update for gcc,CVE-2026-102010,7,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:111140
+https://access.redhat.com/errata/RHSA-2026:111173"
+Red Hat update for gcc,CVE-2026-95619,7.7,,,,12/11 CH - No Exploit/POC known,"https://access.redhat.com/errata/RHSA-2026:111140
+https://access.redhat.com/errata/RHSA-2026:111173"
+Red Hat update for kernel,CVE-2026-89620,7,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111239
+Red Hat update for kernel,CVE-2026-63916,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111239
+Red Hat update for kernel,CVE-2026-68454,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111239
+Red Hat update for kernel,CVE-2026-90000,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111239
+Red Hat update for kernel,CVE-2026-80951,7.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111239
+Red Hat update for kernel,CVE-2026-99490,not available,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111239
+Red Hat update for kernel,CVE-2026-89619,7.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111239
+Red Hat update for kernel,CVE-2026-89999,7,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111239
+Red Hat update for kernel,CVE-2026-99567,7.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111239
+Red Hat update for kernel,CVE-2026-90001,7.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111239
+Red Hat update for kernel,CVE-2026-53384,9.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111239
+Red Hat update for kernel,CVE-2026-64366,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111239
+Red Hat update for kernel,CVE-2026-139683,7.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111239
+Red Hat update for kernel,CVE-2026-90230,9.1,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:111239
+Red Hat update for python3.9,CVE-2026-82049,7.1,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:109345
+Red Hat update for glib2,CVE-2026-86469,5.3,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:109517
+Red Hat update for firefox,CVE-2026-135500,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110456
+Red Hat update for firefox,CVE-2026-135532,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110456
+Red Hat update for firefox,CVE-2026-135565,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110456
+Red Hat update for firefox,CVE-2026-135507,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110456
+Red Hat update for firefox,CVE-2026-135570,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110456
+Red Hat update for firefox,CVE-2026-135524,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110456
+Red Hat update for firefox,CVE-2026-135545,7.1,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110456
+Red Hat update for firefox,CVE-2026-135509,9.6,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110456
+Red Hat update for firefox,CVE-2026-135511,8.8,,,,12/11 CH - No Exploit/POC known,https://access.redhat.com/errata/RHSA-2026:110456
