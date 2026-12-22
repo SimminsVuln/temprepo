@@ -1,482 +1,406 @@
 Title,cve_ids,cvss_v3,"Risk,Score",QID,Detection,Comment,https://lists.apache.org/thread/fgggbv3sjjqw7p6q0j88gspt9b2rb728
-Google Chrome Multiple Vulnerabilities,CVE-2026-153219,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153150,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153222,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153226,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153315,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153102,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153165,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153193,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153234,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153298,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153194,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153303,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153224,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153197,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153262,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153270,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153190,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153295,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153225,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153290,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153186,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153141,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153201,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153211,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153130,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153105,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153313,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153151,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153269,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153132,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153258,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153204,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153214,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153155,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153291,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153233,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153250,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153297,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153104,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153248,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153246,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153218,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153131,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153109,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153253,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153175,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153169,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153144,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153100,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153110,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153148,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153174,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153115,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153117,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153158,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153232,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153323,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153229,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153321,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153292,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153207,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153319,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153320,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153184,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153192,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153279,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153161,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153215,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153134,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153281,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153322,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153120,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153272,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153172,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153202,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153286,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153280,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153167,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153160,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153230,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153216,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153231,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153237,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153284,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153257,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153235,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153316,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153220,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153147,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153328,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153310,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153208,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153138,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153259,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153185,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153154,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153273,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153282,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153149,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153125,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153305,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153326,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153244,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153314,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153206,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153145,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153119,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153163,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153324,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153309,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153239,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153180,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153304,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153096,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153133,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153156,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153097,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153205,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153212,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153312,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153283,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153306,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153260,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153287,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153300,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153162,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153238,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153264,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153311,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153170,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153247,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153122,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153318,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153251,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153137,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153142,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153152,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153182,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153268,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153116,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153196,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153099,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153252,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153317,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153136,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153181,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153243,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153108,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153289,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153293,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153223,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153195,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153276,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153308,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153294,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153301,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153164,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153168,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153139,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153188,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153198,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153327,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153187,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153330,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153143,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153213,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153325,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153189,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153127,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153266,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153111,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153124,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153176,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153118,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153191,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153179,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153307,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153245,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153178,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153227,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153254,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153296,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153114,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153135,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153177,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153278,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153210,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153228,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153241,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153242,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153113,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153183,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153263,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153128,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153267,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153288,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153299,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153123,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153101,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153240,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153199,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153255,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153103,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153203,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153261,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153112,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153331,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153140,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153157,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153285,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153129,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153171,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153265,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153256,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153098,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153126,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153221,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153146,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153275,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153302,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153217,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153274,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153329,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153236,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153200,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153166,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153121,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-153249,n/a,,,,12/17 CH - No Exploit/POC known,"https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html
-https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
-Google Chrome Multiple Vulnerabilities,CVE-2026-121052,n/a,,,,12/17 CH - No Exploit/POC known,"https://bugs.ghostscript.com/show_bug.cgi?id=709672
-https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html
-https://gitlab.freedesktop.org/poppler/poppler/-/work_items/1814
-https://www.dell.com/support/kbdoc/en-us/000532952/dsa-2026-502-security-update-for-dell-thinos-10-for-multiple-third-party-vulnerabilities"
-Google Chrome Multiple Vulnerabilities,CVE-2026-121118,n/a,,,,12/17 CH - No Exploit/POC known,"https://bugs.ghostscript.com/show_bug.cgi?id=709672
-https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html
-https://gitlab.freedesktop.org/poppler/poppler/-/work_items/1814
-https://www.dell.com/support/kbdoc/en-us/000532952/dsa-2026-502-security-update-for-dell-thinos-10-for-multiple-third-party-vulnerabilities"
-Google Chrome Multiple Vulnerabilities,CVE-2026-148009,n/a,,,,12/17 CH - No Exploit/POC known,https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html
-Google Chrome Multiple Vulnerabilities,CVE-2026-148081,n/a,,,,12/17 CH - No Exploit/POC known,https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html
-Google Chrome Multiple Vulnerabilities,CVE-2026-147986,n/a,,,,12/17 CH - No Exploit/POC known,https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html
-Google Chrome Multiple Vulnerabilities,CVE-2026-147884,n/a,,,,12/17 CH - No Exploit/POC known,https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html
-Google Chrome Multiple Vulnerabilities,CVE-2026-147895,n/a,,,,12/17 CH - No Exploit/POC known,https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html
-Google Chrome Multiple Vulnerabilities,CVE-2026-121035,n/a,,,,12/17 CH - No Exploit/POC known,"https://bugs.ghostscript.com/show_bug.cgi?id=709672
-https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html
-https://gitlab.freedesktop.org/poppler/poppler/-/work_items/1814
-https://www.dell.com/support/kbdoc/en-us/000532952/dsa-2026-502-security-update-for-dell-thinos-10-for-multiple-third-party-vulnerabilities"
-Google Chrome Multiple Vulnerabilities,CVE-2026-121083,n/a,,,,12/17 CH - No Exploit/POC known,"https://bugs.ghostscript.com/show_bug.cgi?id=709672
-https://chromereleases.googleblog.com/2026/12/extended-stable-update-for-desktop_01746129279.html
-https://gitlab.freedesktop.org/poppler/poppler/-/work_items/1814
-https://www.dell.com/support/kbdoc/en-us/000532952/dsa-2026-502-security-update-for-dell-thinos-10-for-multiple-third-party-vulnerabilities"
-Cisco Adaptive Security Appliance (ASA) / Cisco Firepower Threat Defense (FTD) SSL VPN Multiple Vulnerabilities,CVE-2026-131529,5.3,,,,12/17 CH - No Exploit/POC known,https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x
-Cisco Adaptive Security Appliance (ASA) / Cisco Firepower Threat Defense (FTD) SSL VPN Multiple Vulnerabilities,CVE-2026-131525,7.4,,,,12/17 CH - No Exploit/POC known,https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x
-Cisco Adaptive Security Appliance (ASA) / Cisco Firepower Threat Defense (FTD) SSL VPN Multiple Vulnerabilities,CVE-2026-131526,6.8,,,,12/17 CH - No Exploit/POC known,https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x
-Cisco Adaptive Security Appliance (ASA) / Cisco Firepower Threat Defense (FTD) SSL VPN Multiple Vulnerabilities,CVE-2026-131527,6.8,,,,12/17 CH - No Exploit/POC known,https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x
+Jetbrains PyCharm Multiple Vulnerabilities,CVE-2026-152688,7.8,,No Known,No Known,,https://www.jetbrains.com/privacy-security/issues-fixed
+Jetbrains PyCharm Multiple Vulnerabilities,CVE-2026-123854,5.5,,No Known,No Known,,https://www.jetbrains.com/privacy-security/issues-fixed
+Jetbrains PyCharm Multiple Vulnerabilities,CVE-2026-152704,5.5,,No Known,No Known,,https://www.jetbrains.com/privacy-security/issues-fixed
+Jetbrains PyCharm Multiple Vulnerabilities,CVE-2026-152705,8.6,,No Known,No Known,,https://www.jetbrains.com/privacy-security/issues-fixed
+Jetbrains PyCharm Multiple Vulnerabilities,CVE-2026-152703,7.1,,No Known,No Known,,https://www.jetbrains.com/privacy-security/issues-fixed
+Red Hat JBoss Enterprise Application Platform Multiple Vulnerabilities,CVE-2026-49364,9.1,,No Known,No Known,,"https://access.redhat.com/errata/RHSA-2026:99097
+https://access.redhat.com/errata/RHSA-2026:99098
+https://access.redhat.com/errata/RHSA-2026:99099"
+Red Hat JBoss Enterprise Application Platform Multiple Vulnerabilities,CVE-2026-84725,8.1,,No Known,No Known,,"https://access.redhat.com/errata/RHSA-2026:99097
+https://access.redhat.com/errata/RHSA-2026:99098
+https://access.redhat.com/errata/RHSA-2026:99099"
+Red Hat JBoss Enterprise Application Platform Multiple Vulnerabilities,CVE-2026-54515,5.3,,No Known,No Known,,"https://access.redhat.com/errata/RHSA-2026:99097
+https://access.redhat.com/errata/RHSA-2026:99098
+https://access.redhat.com/errata/RHSA-2026:99099"
+Red Hat JBoss Enterprise Application Platform Multiple Vulnerabilities,CVE-2026-49362,7.5,,No Known,No Known,,"https://access.redhat.com/errata/RHSA-2026:99097
+https://access.redhat.com/errata/RHSA-2026:99098
+https://access.redhat.com/errata/RHSA-2026:99099"
+Red Hat JBoss Enterprise Application Platform Multiple Vulnerabilities,CVE-2026-57967,9.8,,No Known,Publicly Available,,"https://access.redhat.com/errata/RHSA-2026:99097
+https://access.redhat.com/errata/RHSA-2026:99098
+https://access.redhat.com/errata/RHSA-2026:99099"
+Apple iOS / iPadOS Multiple Vulnerabilities,CVE-2026-145459,7,,Reported,No Known,,https://support.apple.com/en-us/150281
+Atlassian Jira Information Disclosure Vulnerability,CVE-2026-21590,not available,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27069
+Atlassian Jira Bouncy Castle Information Disclosure Vulnerability,CVE-2026-71883,not available,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27103
+Atlassian Jira Rejection Notice,CVE-2026-47889,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27102
+Atlassian Jira Spring Framework Denial of Service Vulnerability,CVE-2026-47886,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/JSWSERVER-27004
+https://jira.atlassian.com/browse/JSWSERVER-27100
+https://spring.io/security/cve-2026-47886"
+Atlassian Jira spring-data-commons Denial of Service Vulnerability,CVE-2026-41695,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27099
+Atlassian Jira micrometer-core Denial of Service Vulnerability,CVE-2026-40984,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27098
+Atlassian Jira Cross-Site Scripting Vulnerability,CVE-2026-16633,8.1,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27097
+Atlassian Jira parsson Denial of Service Vulnerability,CVE-2026-9563,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27096
+Atlassian Jira Bouncy Castle Information Disclosure Vulnerability,CVE-2026-71884,not available,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6705
+https://jira.atlassian.com/browse/JSWSERVER-27094"
+Atlassian Jira spring-web Denial of Service Vulnerability,CVE-2026-47885,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27091
+Atlassian Jira netty-codec-http2 Security Bypass Vulnerability,CVE-2026-93567,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6654
+https://jira.atlassian.com/browse/JSWSERVER-27089"
+Atlassian Jira Security Bypass Vulnerability,CVE-2026-93569,8.2,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27088
+Atlassian Jira netty-codec-http2 Security Bypass Vulnerability,CVE-2026-93568,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6652
+https://jira.atlassian.com/browse/JSWSERVER-27087"
+Atlassian Jira Spring Framework Denial of Service Vulnerability,CVE-2026-59282,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/JSWSERVER-27008
+https://jira.atlassian.com/browse/JSWSERVER-27086"
+Atlassian Jira brace-expansion library Denial of Service Vulnerability,CVE-2026-102276,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27085
+Atlassian Jira brace-expansion library Denial of Service Vulnerability,CVE-2026-102278,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27084
+Atlassian Jira Netty Rejection Notice,CVE-2026-93488,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27083
+Atlassian Jira Netty Denial of Service Vulnerability,CVE-2026-93558,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27082
+Atlassian Jira Netty Denial of Service Vulnerability,CVE-2026-93491,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27081
+Atlassian Jira Bouncy Castle Security Bypass Vulnerability,CVE-2026-71889,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6681
+https://jira.atlassian.com/browse/JSWSERVER-27076"
+Atlassian Jira Apache Tomcat Rejection Notice,CVE-2026-80353,8.1,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27075
+Atlassian Jira Security Bypass Vulnerability,CVE-2026-71888,not available,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6707
+https://jira.atlassian.com/browse/JSWSERVER-27074"
+Atlassian Jira CSSOM Denial of Service Vulnerability,CVE-2026-93752,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27072
+Atlassian Jira Apache Tomcat Security Bypass Vulnerability,CVE-2026-55957,7.3,,No Known,Publicly Available,,https://jira.atlassian.com/browse/JSWSERVER-27071
+Atlassian Jira uri.js Script Insertion Vulnerability,CVE-2022-1243,6.1,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27067
+Atlassian Jira uri.js Security Bypass Vulnerability,CVE-2022-0868,6.1,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27066
+Atlassian Jira undici Denial of Service Vulnerability,CVE-2026-87018,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27049
+Atlassian Jira undici Denial of Service Vulnerability,CVE-2026-109869,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27048
+Atlassian Jira undici Security Bypass Vulnerability,CVE-2026-109383,7.4,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27047
+"Atlassian Jira ""escapeRegex()"" Information Disclosure Vulnerability",CVE-2026-40895,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-
+"Atlassian Jira ""escapeRegex()"" Information Disclosure Vulnerability",CVE-2026-111755,5.9,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-
+Atlassian Jira follow-redirects Information Disclosure Vulnerability,CVE-2026-111756,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27040
+Atlassian Jira Apache Tomcat Security Bypass Vulnerability,CVE-2026-59083,9.1,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6650
+https://jira.atlassian.com/browse/JSWSERVER-27034"
+Atlassian Jira Apache Tomcat Rejection Notice,CVE-2026-59084,9.1,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6649
+https://jira.atlassian.com/browse/JSWSERVER-27032"
+Atlassian Jira Security Bypass Vulnerability,CVE-2026-93565,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6648
+https://jira.atlassian.com/browse/JSWSERVER-27031"
+Atlassian Jira Rejection Notice,,not available,,not available,not available,,https://jira.atlassian.com/browse/JSWSERVER-27030
+Atlassian Jira braces Rejection Notice,CVE-2026-93687,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27023
+Atlassian Jira httpcore5-h2 Denial of Service Vulnerability,CVE-2026-54428,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27006
+Atlassian Jira Information Disclosure Vulnerability,CVE-2026-21607,not available,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27107
+Atlassian Jira Information Disclosure Vulnerability,CVE-2026-21606,not available,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27106
+Atlassian Jira spring-webmvc Arbitrary Code Execution Vulnerability,CVE-2026-47884,9.8,,No Known,Publicly Available,,https://jira.atlassian.com/browse/JSWSERVER-27077
+Atlassian Jira jackson-databind Denial of Service Vulnerability,CVE-2026-91777,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/BAM-26691
+https://jira.atlassian.com/browse/CWD-6698
+https://jira.atlassian.com/browse/JSWSERVER-27183"
+Atlassian Jira spring-ldap-core Security Bypass Vulnerability,CVE-2026-41720,7.4,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27177
+Atlassian Jira tar Security Bypass Vulnerability,CVE-2026-140249,not available,,No Known,No Known,,"https://jira.atlassian.com/browse/BSERV-20784
+https://jira.atlassian.com/browse/BSERV-20785
+https://jira.atlassian.com/browse/BSERV-20786
+https://jira.atlassian.com/browse/BSERV-20787
+https://jira.atlassian.com/browse/BSERV-20793
+https://jira.atlassian.com/browse/BSERV-20794
+https://jira.atlassian.com/browse/BSERV-20797
+https://jira.atlassian.com/browse/BSERV-20798
+https://jira.atlassian.com/browse/BSERV-20800
+https://jira.atlassian.com/browse/JSWSERVER-27148"
+Atlassian Jira httpclient5 Security Bypass Vulnerability,CVE-2026-71290,9.1,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27015
+Atlassian Jira flat Denial of Service Vulnerability,CVE-2026-119051,5.9,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27133
+Atlassian Jira gray-matter gray-matter Arbitrary Code Execution Vulnerability,CVE-2026-78847,9.8,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27130
+Atlassian Jira spring-webmvc Data Manipulation Vulnerability,CVE-2026-59313,9.8,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27092
+Atlassian Jira snappy-java Rejection Notice,CVE-2026-93452,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27184
+Atlassian Jira jackson-core Denial of Service Vulnerability,CVE-2026-89425,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/BAM-26689
+https://jira.atlassian.com/browse/CWD-6708
+https://jira.atlassian.com/browse/JSWSERVER-27180"
+Atlassian Jira jackson-databind Denial of Service Vulnerability,CVE-2026-91776,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/BAM-26690
+https://jira.atlassian.com/browse/CWD-6699
+https://jira.atlassian.com/browse/JSWSERVER-27182"
+Atlassian Jira snappy-java Vulnerability,CVE-2026-90559,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27181
+Atlassian Jira jackson-core Denial of Service Vulnerability,CVE-2026-89407,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/BAM-26692
+https://jira.atlassian.com/browse/JSWSERVER-27179"
+Atlassian Jira UUID Security Bypass Vulnerability,CVE-2026-41988,3.2,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27178
+Atlassian Jira uri-js Denial of Service Vulnerability,CVE-2026-93690,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27131
+Atlassian Jira spring-webmvc Data Manipulation Vulnerability,CVE-2026-47890,9.8,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27093
+Atlassian Jira jackson-databind Denial of Service Vulnerability,CVE-2026-68497,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/BAM-26688
+https://jira.atlassian.com/browse/JSWSERVER-27014"
+Atlassian Jira httpcore5 Denial of Service Vulnerability,CVE-2026-54399,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27005
+Atlassian Jira spring-expression Rejection Notice,CVE-2026-59283,9.1,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27090
+Atlassian Jira form-data Rejection Notice,CVE-2026-12143,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/BAM-26479
+https://jira.atlassian.com/browse/CWD-6588
+https://jira.atlassian.com/browse/JSWSERVER-26907"
+Atlassian Jira Cross-Site Scripting Vulnerability,CVE-2026-21608,not available,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27108
+Atlassian Jira jackson-databind Security Bypass Vulnerability,CVE-2026-110879,9.8,,No Known,No Known,,"https://jira.atlassian.com/browse/BAM-26694
+https://jira.atlassian.com/browse/JSWSERVER-27132"
+Atlassian Jira Apache Tomcat Security Bypass Vulnerability,CVE-2026-75973,7.3,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6691
+https://jira.atlassian.com/browse/JSWSERVER-27037"
+Atlassian Jira Apache Tomcat Rejection Notice,CVE-2026-93446,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6684
+https://jira.atlassian.com/browse/JSWSERVER-27078"
+Atlassian Jira Apache Tomcat Data Manipulation Vulnerability,CVE-2026-77762,8.1,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6689
+https://jira.atlassian.com/browse/JSWSERVER-27036"
+Atlassian Jira Apache Tomcat Data Manipulation Vulnerability,CVE-2026-86350,9.1,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27045
+Atlassian Jira Apache Tomcat Security Bypass Vulnerability,CVE-2026-118028,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/BAM-26675
+https://jira.atlassian.com/browse/JSWSERVER-27115"
+Atlassian Jira snappy-java Denial of Service Vulnerability,CVE-2026-108106,7.5,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27095
+Atlassian Jira Apache Tomcat Denial of Service Vulnerability,CVE-2026-78437,7.3,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27044
+Atlassian Jira Apache Tomcat Denial of Service Vulnerability,CVE-2026-78383,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6687
+https://jira.atlassian.com/browse/JSWSERVER-27035"
+Atlassian Jira Apache Tomcat Security Bypass Vulnerability,CVE-2026-76183,9.8,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6688
+https://jira.atlassian.com/browse/JSWSERVER-27039"
+Atlassian Jira Apache Tomcat Security Bypass Vulnerability,CVE-2026-65637,9.8,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-26977
+Atlassian Jira Apache Tomcat Data Manipulation Vulnerability,CVE-2026-88041,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6682
+https://jira.atlassian.com/browse/JSWSERVER-27101"
+Atlassian Jira Apache Tomcat Vulnerability,CVE-2026-101356,9.1,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6685
+https://jira.atlassian.com/browse/JSWSERVER-27079"
+Atlassian Jira Apache Tomcat Security Bypass Vulnerability,CVE-2026-86248,9.8,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6694
+https://jira.atlassian.com/browse/JSWSERVER-27042"
+Atlassian Jira tomcat-jni Rejection Notice,CVE-2026-86246,9.1,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27125
+Atlassian Jira decode-uri-component Denial of Service Vulnerability,CVE-2026-118664,not available,,No Known,No Known,,https://jira.atlassian.com/browse/JSWSERVER-27070
+Atlassian Jira Apache Tomcat Security Bypass Vulnerability,CVE-2026-101296,8.1,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6683
+https://jira.atlassian.com/browse/JSWSERVER-27080"
+Atlassian Jira Apache Tomcat Denial of Service Vulnerability,CVE-2026-79677,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6690
+https://jira.atlassian.com/browse/JSWSERVER-27033"
+Atlassian Jira jackson-core Denial of Service Vulnerability,CVE-2026-68498,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/BAM-26693
+https://jira.atlassian.com/browse/JSWSERVER-27129"
+Atlassian Jira Apache Tomcat Data Manipulation Vulnerability,CVE-2026-87022,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6711
+https://jira.atlassian.com/browse/JSWSERVER-27043"
+Atlassian Jira Apache Tomcat Denial of Service Vulnerability,CVE-2026-77791,7.5,,No Known,No Known,,"https://jira.atlassian.com/browse/CWD-6709
+https://jira.atlassian.com/browse/JSWSERVER-27038"
+Atlassian Jira lodash Rejection Notice,CVE-2026-4800,9.8,,No Known,Publicly Available,,https://jira.atlassian.com/browse/JSWSERVER-26806
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-155257,4.3,,No Known,No Known,,"https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-18-2026
+https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-21-2026"
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-155247,8.3,,No Known,No Known,,"https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-18-2026
+https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-21-2026"
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-155252,8.1,,No Known,No Known,,"https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-18-2026
+https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-21-2026"
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-155246,3.1,,No Known,No Known,,"https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-18-2026
+https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-21-2026"
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-155245,8.8,,No Known,No Known,,"https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-18-2026
+https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-21-2026"
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-155242,9.6,,No Known,No Known,,"https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-18-2026
+https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-21-2026"
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-155250,4.3,,No Known,No Known,,"https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-18-2026
+https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-21-2026"
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-155244,6.5,,No Known,No Known,,"https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-18-2026
+https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-21-2026"
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-155248,8.3,,No Known,No Known,,"https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-18-2026
+https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-21-2026"
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-155256,4.3,,No Known,No Known,,"https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-18-2026
+https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-21-2026"
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-155243,8.8,,No Known,No Known,,"https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-18-2026
+https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-21-2026"
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-155254,8.8,,No Known,Publicly Available,,"https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-18-2026
+https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-21-2026"
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-155249,8.8,,Reported,No Known,,"https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-18-2026
+https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-21-2026"
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-155251,4.3,,No Known,No Known,,"https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-18-2026
+https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-21-2026"
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153231,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153188,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153313,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153109,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153110,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153199,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153298,5.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153203,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153229,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153155,6.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153250,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153193,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153312,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153267,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153182,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153164,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153163,7.5,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153228,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153252,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153223,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153104,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153251,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153303,8.8,,No Known,Publicly Available,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153290,6.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153278,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153324,6.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153246,3.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153304,8.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153183,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153227,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153253,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153285,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153319,6.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153194,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153187,8.8,,not available,not available,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153256,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153097,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153269,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153225,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153141,8.8,,No Known,Publicly Available,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153098,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153121,8.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153241,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153257,6.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153293,6.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153168,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153108,7.5,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153299,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153148,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153236,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153233,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153099,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153129,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153185,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153318,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153154,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153287,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153118,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153262,8.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153114,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153205,6.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153132,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153215,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153172,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153142,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153145,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153160,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153202,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153268,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153166,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153316,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153149,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153327,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153219,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153294,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153260,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153174,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153137,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153309,6.5,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153169,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153198,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153195,8.8,,No Known,Publicly Available,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153138,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153214,6.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153270,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153186,4.7,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153211,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153314,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153207,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153131,8.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153204,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153255,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153167,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153157,4.3,,No Known,Publicly Available,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153291,9.6,,Reported,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153135,6.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153254,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153331,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153134,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153144,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153224,7.5,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153230,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153310,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153192,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153320,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153265,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153300,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153220,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153272,6.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153315,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153284,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153175,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153170,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153259,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153122,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153190,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153242,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153321,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153239,8.3,,No Known,Publicly Available,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153103,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153096,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153274,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153276,5.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153329,6.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153143,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153117,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153120,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153297,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153283,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153222,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153119,9.6,,not available,not available,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153326,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153322,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153295,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153238,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153140,9.6,,No Known,Publicly Available,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153275,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153161,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153234,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153176,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153217,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153158,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153286,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153249,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153115,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153323,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153150,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153151,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153325,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153197,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153200,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153258,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153112,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153279,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153301,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153308,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153126,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153127,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153128,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153240,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153113,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153152,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153245,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153330,3.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153273,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153212,6.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153130,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153184,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153156,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153213,6.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153216,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153162,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153296,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153191,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153101,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153235,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153282,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153181,8.3,,No Known,Publicly Available,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153105,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153244,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153116,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153136,6.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153208,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153243,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153305,6.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153125,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153146,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153210,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153247,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153218,6.1,,No Known,Publicly Available,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153317,6.1,,Reported,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153206,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153292,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153123,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153226,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153189,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153111,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153124,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153264,8.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153139,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153178,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153179,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153263,9,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153196,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153237,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153288,6.1,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153328,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153102,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153280,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153100,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153177,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153165,7.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153133,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153171,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153289,8.8,,No Known,Publicly Available,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153248,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153147,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153232,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153261,7.5,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153302,8.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153307,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153266,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153180,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153281,9.6,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153311,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153201,4.3,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153221,9.6,,not available,not available,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
+Microsoft Edge (Chromium-Based) Multiple Vulnerabilities,CVE-2026-153306,8.8,,No Known,No Known,,https://learn.microsoft.com/en-us/DeployEdge/microsoft-edge-relnotes-security#december-17-2026
