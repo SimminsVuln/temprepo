@@ -1,0 +1,212 @@
+Title,cve_ids,cvss_v3,"Risk,Score",QID,Detection,Comment,https://lists.apache.org/thread/fgggbv3sjjqw7p6q0j88gspt9b2rb728
+Red Hat update for glibc,CVE-2026-136270,"https://access.redhat.com/errata/RHSA-2026:110773
+https://access.redhat.com/errata/RHSA-2026:110775
+https://access.redhat.com/errata/RHSA-2026:110819",,,,,
+Red Hat update for glibc,CVE-2026-84243,"https://access.redhat.com/errata/RHSA-2026:110773
+https://access.redhat.com/errata/RHSA-2026:110775
+https://access.redhat.com/errata/RHSA-2026:110819",,,,,
+Red Hat gstreamer1 Rejection Notice,CVE-2026-125704,"https://access.redhat.com/errata/RHSA-2026:110537
+https://access.redhat.com/errata/RHSA-2026:110584
+https://access.redhat.com/errata/RHSA-2026:110585
+https://access.redhat.com/errata/RHSA-2026:110586
+https://access.redhat.com/errata/RHSA-2026:111361
+https://access.redhat.com/errata/RHSA-2026:114985
+https://access.redhat.com/errata/RHSA-2026:99129
+https://access.redhat.com/errata/RHSA-2026:99228",,,,,
+Red Hat update for python-zstandard,CVE-2026-124851,"https://access.redhat.com/errata/RHSA-2026:109203
+https://access.redhat.com/errata/RHSA-2026:109348
+https://access.redhat.com/errata/RHSA-2026:110562",,,,,
+Red Hat update for fltk,CVE-2026-116724,"https://access.redhat.com/errata/RHSA-2026:100674
+https://access.redhat.com/errata/RHSA-2026:100695
+https://access.redhat.com/errata/RHSA-2026:102089
+https://access.redhat.com/errata/RHSA-2026:102937
+https://access.redhat.com/errata/RHSA-2026:102938
+https://access.redhat.com/errata/RHSA-2026:102939
+https://access.redhat.com/errata/RHSA-2026:102941
+https://access.redhat.com/errata/RHSA-2026:104745",,,,,
+Red Hat update for fltk,CVE-2026-116723,"https://access.redhat.com/errata/RHSA-2026:100674
+https://access.redhat.com/errata/RHSA-2026:100695
+https://access.redhat.com/errata/RHSA-2026:102089
+https://access.redhat.com/errata/RHSA-2026:102937
+https://access.redhat.com/errata/RHSA-2026:102938
+https://access.redhat.com/errata/RHSA-2026:102939
+https://access.redhat.com/errata/RHSA-2026:102941
+https://access.redhat.com/errata/RHSA-2026:104745",,,,,
+Red Hat update for krb5,CVE-2026-112320,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-107778,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-112315,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-112323,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-112316,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-107884,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-111423,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-112318,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-112319,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-112322,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-119079,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-71200,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-112314,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-112317,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-112321,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-118380,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-71199,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-107364,"https://access.redhat.com/errata/RHSA-2026:104755
+https://access.redhat.com/errata/RHSA-2026:109209
+https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:109501
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for krb5,CVE-2026-107708,"https://access.redhat.com/errata/RHSA-2026:109219
+https://access.redhat.com/errata/RHSA-2026:109226
+https://access.redhat.com/errata/RHSA-2026:109227
+https://access.redhat.com/errata/RHSA-2026:99715",,,,,
+Red Hat update for nodejs26,CVE-2026-105482,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-48933,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-56850,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-58042,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-48934,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-13697,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-48618,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-102278,"https://access.redhat.com/errata/RHSA-2026:100140
+https://access.redhat.com/errata/RHSA-2026:100147
+https://access.redhat.com/errata/RHSA-2026:98619",,,,,
+Red Hat update for nodejs26,CVE-2026-48931,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-48928,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-58041,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-106069,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-48935,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-109383,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-102276,"https://access.redhat.com/errata/RHSA-2026:100140
+https://access.redhat.com/errata/RHSA-2026:100147
+https://access.redhat.com/errata/RHSA-2026:98619",,,,,
+Red Hat update for nodejs26,CVE-2026-87018,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-48930,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-105483,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-56847,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-109869,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-48936,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-48619,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-48615,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-56848,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-58045,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-109829,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-58044,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-58039,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-58040,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-48617,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for nodejs26,CVE-2026-58043,https://access.redhat.com/errata/RHSA-2026:98619,,,,,
+Red Hat update for flatpak-builder,CVE-2026-86320,"https://access.redhat.com/errata/RHSA-2026:80973
+https://access.redhat.com/errata/RHSA-2026:84832
+https://access.redhat.com/errata/RHSA-2026:84833
+https://access.redhat.com/errata/RHSA-2026:84842
+https://access.redhat.com/errata/RHSA-2026:86714
+https://access.redhat.com/errata/RHSA-2026:98536
+https://access.redhat.com/errata/RHSA-2026:98642",,,,,
+Red Hat update for gcc-toolset-15-gcc,CVE-2026-102010,https://access.redhat.com/errata/RHSA-2026:90915,,,,,
+Red Hat update for ghostscript,CVE-2026-101258,"https://access.redhat.com/errata/RHSA-2026:83551
+https://access.redhat.com/errata/RHSA-2026:83552
+https://access.redhat.com/errata/RHSA-2026:83553",,,,,
+Red Hat update for ghostscript,CVE-2026-103226,"https://access.redhat.com/errata/RHSA-2026:83551
+https://access.redhat.com/errata/RHSA-2026:83552
+https://access.redhat.com/errata/RHSA-2026:83553",,,,,
